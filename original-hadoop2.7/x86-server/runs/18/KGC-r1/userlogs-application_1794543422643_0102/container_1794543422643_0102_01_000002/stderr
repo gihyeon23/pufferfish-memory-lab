@@ -1,0 +1,673 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/inuos/hadoop-data/nm-local-dir/usercache/inuos/filecache/10/__spark_libs__3438953926392747331.zip/slf4j-log4j12-1.7.16.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/local/hadoop-2.4.0/share/hadoop/common/lib/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+26/12/02 23:54:34 INFO executor.CoarseGrainedExecutorBackend: Started daemon with process name: 10@ubuntu
+26/12/02 23:54:34 INFO util.SignalUtils: Registered signal handler for TERM
+26/12/02 23:54:34 INFO util.SignalUtils: Registered signal handler for HUP
+26/12/02 23:54:34 INFO util.SignalUtils: Registered signal handler for INT
+26/12/02 23:54:35 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing view acls to: root,inuos
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing modify acls to: root,inuos
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/02 23:54:35 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(root, inuos); groups with view permissions: Set(); users  with modify permissions: Set(root, inuos); groups with modify permissions: Set()
+26/12/02 23:54:35 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:39716 after 81 ms (0 ms spent in bootstraps)
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing view acls to: root,inuos
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing modify acls to: root,inuos
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/02 23:54:35 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/02 23:54:35 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(root, inuos); groups with view permissions: Set(); users  with modify permissions: Set(root, inuos); groups with modify permissions: Set()
+26/12/02 23:54:36 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:39716 after 2 ms (0 ms spent in bootstraps)
+26/12/02 23:54:36 INFO storage.DiskBlockManager: Created local directory at /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0102/blockmgr-a3d4837f-b2b3-4324-aec6-a45d9dd3e5e6
+26/12/02 23:54:36 INFO memory.MemoryStore: MemoryStore started with capacity 8.4 GB
+26/12/02 23:54:36 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.133.4:39716
+26/12/02 23:54:36 INFO executor.CoarseGrainedExecutorBackend: Successfully registered with driver
+26/12/02 23:54:36 INFO executor.Executor: Starting executor ID 1 on host ubuntu
+26/12/02 23:54:36 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46591.
+26/12/02 23:54:36 INFO netty.NettyBlockTransferService: Server created on ubuntu:46591
+26/12/02 23:54:36 INFO storage.BlockManagerMaster: Registering BlockManager BlockManagerId(1, ubuntu, 46591)
+26/12/02 23:54:36 INFO storage.BlockManagerMaster: Registered BlockManager BlockManagerId(1, ubuntu, 46591)
+26/12/02 23:54:37 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 0
+26/12/02 23:54:37 INFO executor.Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/12/02 23:54:37 INFO executor.Executor: Fetching spark://192.168.133.4:39716/jars/sparkbench-assembly-6.0-dist.jar with timestamp 1796273661690
+26/12/02 23:54:37 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:39716 after 3 ms (0 ms spent in bootstraps)
+26/12/02 23:54:37 INFO util.Utils: Fetching spark://192.168.133.4:39716/jars/sparkbench-assembly-6.0-dist.jar to /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0102/spark-eb8544d6-a83b-4dc3-b3a0-eb5419152384/fetchFileTemp5382667749298536948.tmp
+26/12/02 23:54:38 INFO util.Utils: Copying /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0102/spark-eb8544d6-a83b-4dc3-b3a0-eb5419152384/14663770441796273661690_cache to /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0102/container_1794543422643_0102_01_000002/./sparkbench-assembly-6.0-dist.jar
+26/12/02 23:54:38 INFO executor.Executor: Adding file:/home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0102/container_1794543422643_0102_01_000002/./sparkbench-assembly-6.0-dist.jar to class loader
+26/12/02 23:54:38 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 1
+26/12/02 23:54:38 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:34626 after 2 ms (0 ms spent in bootstraps)
+26/12/02 23:54:38 INFO memory.MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 2.4 KB, free 8.4 GB)
+26/12/02 23:54:38 INFO broadcast.TorrentBroadcast: Reading broadcast variable 1 took 147 ms
+26/12/02 23:54:38 INFO memory.MemoryStore: Block broadcast_1 stored as values in memory (estimated size 4.1 KB, free 8.4 GB)
+26/12/02 23:54:38 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00000:0+134217728
+26/12/02 23:54:38 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 0
+26/12/02 23:54:38 INFO memory.MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 23.3 KB, free 8.4 GB)
+26/12/02 23:54:38 INFO broadcast.TorrentBroadcast: Reading broadcast variable 0 took 15 ms
+26/12/02 23:54:38 INFO memory.MemoryStore: Block broadcast_0 stored as values in memory (estimated size 294.8 KB, free 8.4 GB)
+26/12/02 23:54:39 INFO Configuration.deprecation: mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+26/12/02 23:54:39 INFO Configuration.deprecation: mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+26/12/02 23:54:39 INFO Configuration.deprecation: mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+26/12/02 23:54:39 INFO Configuration.deprecation: mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+26/12/02 23:54:39 INFO Configuration.deprecation: mapred.job.id is deprecated. Instead, use mapreduce.job.id
+26/12/02 23:56:09 INFO executor.Executor: Finished task 0.0 in stage 0.0 (TID 0). 2578 bytes result sent to driver
+26/12/02 23:56:09 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 1
+26/12/02 23:56:09 INFO executor.Executor: Running task 1.0 in stage 0.0 (TID 1)
+26/12/02 23:56:09 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00000:134217728+25705104
+26/12/02 23:56:21 INFO executor.Executor: Finished task 1.0 in stage 0.0 (TID 1). 1564 bytes result sent to driver
+26/12/02 23:56:21 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 2
+26/12/02 23:56:21 INFO executor.Executor: Running task 2.0 in stage 0.0 (TID 2)
+26/12/02 23:56:21 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00001:0+134217728
+26/12/02 23:57:49 INFO executor.Executor: Finished task 2.0 in stage 0.0 (TID 2). 1564 bytes result sent to driver
+26/12/02 23:57:49 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 3
+26/12/02 23:57:49 INFO executor.Executor: Running task 3.0 in stage 0.0 (TID 3)
+26/12/02 23:57:49 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00001:134217728+25660109
+26/12/02 23:58:05 INFO executor.Executor: Finished task 3.0 in stage 0.0 (TID 3). 1491 bytes result sent to driver
+26/12/02 23:58:05 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 4
+26/12/02 23:58:05 INFO executor.Executor: Running task 4.0 in stage 0.0 (TID 4)
+26/12/02 23:58:05 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00002:0+134217728
+26/12/02 23:59:02 INFO executor.Executor: Finished task 4.0 in stage 0.0 (TID 4). 1564 bytes result sent to driver
+26/12/02 23:59:02 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 5
+26/12/02 23:59:02 INFO executor.Executor: Running task 5.0 in stage 0.0 (TID 5)
+26/12/02 23:59:02 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00002:134217728+31632458
+26/12/02 23:59:13 INFO executor.Executor: Finished task 5.0 in stage 0.0 (TID 5). 1564 bytes result sent to driver
+26/12/02 23:59:13 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 6
+26/12/02 23:59:13 INFO executor.Executor: Running task 6.0 in stage 0.0 (TID 6)
+26/12/02 23:59:13 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00003:0+134217728
+26/12/03 00:00:20 INFO executor.Executor: Finished task 6.0 in stage 0.0 (TID 6). 1564 bytes result sent to driver
+26/12/03 00:00:20 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 7
+26/12/03 00:00:20 INFO executor.Executor: Running task 7.0 in stage 0.0 (TID 7)
+26/12/03 00:00:20 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00003:134217728+37093267
+26/12/03 00:00:34 INFO executor.Executor: Finished task 7.0 in stage 0.0 (TID 7). 1564 bytes result sent to driver
+26/12/03 00:00:34 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 8
+26/12/03 00:00:34 INFO executor.Executor: Running task 8.0 in stage 0.0 (TID 8)
+26/12/03 00:00:34 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00004:0+134217728
+26/12/03 00:01:42 INFO executor.Executor: Finished task 8.0 in stage 0.0 (TID 8). 1564 bytes result sent to driver
+26/12/03 00:01:42 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 9
+26/12/03 00:01:42 INFO executor.Executor: Running task 9.0 in stage 0.0 (TID 9)
+26/12/03 00:01:42 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00004:134217728+37026944
+26/12/03 00:01:55 INFO executor.Executor: Finished task 9.0 in stage 0.0 (TID 9). 1564 bytes result sent to driver
+26/12/03 00:01:55 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 10
+26/12/03 00:01:55 INFO executor.Executor: Running task 10.0 in stage 0.0 (TID 10)
+26/12/03 00:01:55 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00005:0+134217728
+26/12/03 00:02:45 INFO executor.Executor: Finished task 10.0 in stage 0.0 (TID 10). 1564 bytes result sent to driver
+26/12/03 00:02:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 11
+26/12/03 00:02:45 INFO executor.Executor: Running task 11.0 in stage 0.0 (TID 11)
+26/12/03 00:02:45 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00005:134217728+37076089
+26/12/03 00:03:04 INFO executor.Executor: Finished task 11.0 in stage 0.0 (TID 11). 1564 bytes result sent to driver
+26/12/03 00:03:04 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 12
+26/12/03 00:03:04 INFO executor.Executor: Running task 12.0 in stage 0.0 (TID 12)
+26/12/03 00:03:04 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00006:0+134217728
+26/12/03 00:03:54 INFO executor.Executor: Finished task 12.0 in stage 0.0 (TID 12). 1564 bytes result sent to driver
+26/12/03 00:03:54 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 13
+26/12/03 00:03:54 INFO executor.Executor: Running task 13.0 in stage 0.0 (TID 13)
+26/12/03 00:03:54 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00006:134217728+37071190
+26/12/03 00:04:08 INFO executor.Executor: Finished task 13.0 in stage 0.0 (TID 13). 1564 bytes result sent to driver
+26/12/03 00:04:08 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 14
+26/12/03 00:04:08 INFO executor.Executor: Running task 14.0 in stage 0.0 (TID 14)
+26/12/03 00:04:08 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00007:0+134217728
+26/12/03 00:05:28 INFO executor.Executor: Finished task 14.0 in stage 0.0 (TID 14). 1564 bytes result sent to driver
+26/12/03 00:05:28 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 15
+26/12/03 00:05:28 INFO executor.Executor: Running task 15.0 in stage 0.0 (TID 15)
+26/12/03 00:05:28 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Pagerank/Input/edges/part-00007:134217728+21303649
+26/12/03 00:05:37 INFO executor.Executor: Finished task 15.0 in stage 0.0 (TID 15). 1564 bytes result sent to driver
+26/12/03 00:05:37 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 16
+26/12/03 00:05:37 INFO executor.Executor: Running task 0.0 in stage 1.0 (TID 16)
+26/12/03 00:05:37 INFO spark.MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+26/12/03 00:05:37 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 2
+26/12/03 00:05:38 INFO memory.MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 2.5 KB, free 8.4 GB)
+26/12/03 00:05:38 INFO broadcast.TorrentBroadcast: Reading broadcast variable 2 took 21 ms
+26/12/03 00:05:38 INFO memory.MemoryStore: Block broadcast_2 stored as values in memory (estimated size 4.6 KB, free 8.4 GB)
+26/12/03 00:05:38 INFO spark.MapOutputTrackerWorker: Don't have map outputs for shuffle 4, fetching them
+26/12/03 00:05:38 INFO spark.MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.133.4:39716)
+26/12/03 00:05:38 INFO spark.MapOutputTrackerWorker: Got the output locations
+26/12/03 00:05:38 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:05:38 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 9 ms
+26/12/03 00:05:53 INFO executor.Executor: Finished task 0.0 in stage 1.0 (TID 16). 2704 bytes result sent to driver
+26/12/03 00:05:53 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 17
+26/12/03 00:05:53 INFO executor.Executor: Running task 1.0 in stage 1.0 (TID 17)
+26/12/03 00:05:53 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:05:53 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:06:05 INFO executor.Executor: Finished task 1.0 in stage 1.0 (TID 17). 1956 bytes result sent to driver
+26/12/03 00:06:05 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 18
+26/12/03 00:06:05 INFO executor.Executor: Running task 2.0 in stage 1.0 (TID 18)
+26/12/03 00:06:05 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:06:05 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:06:16 INFO executor.Executor: Finished task 2.0 in stage 1.0 (TID 18). 1956 bytes result sent to driver
+26/12/03 00:06:16 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 19
+26/12/03 00:06:16 INFO executor.Executor: Running task 3.0 in stage 1.0 (TID 19)
+26/12/03 00:06:16 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:06:16 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:06:27 INFO executor.Executor: Finished task 3.0 in stage 1.0 (TID 19). 1956 bytes result sent to driver
+26/12/03 00:06:27 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 20
+26/12/03 00:06:27 INFO executor.Executor: Running task 4.0 in stage 1.0 (TID 20)
+26/12/03 00:06:27 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:06:27 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:06:37 INFO executor.Executor: Finished task 4.0 in stage 1.0 (TID 20). 1956 bytes result sent to driver
+26/12/03 00:06:37 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 21
+26/12/03 00:06:37 INFO executor.Executor: Running task 5.0 in stage 1.0 (TID 21)
+26/12/03 00:06:37 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:06:37 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:06:48 INFO executor.Executor: Finished task 5.0 in stage 1.0 (TID 21). 1883 bytes result sent to driver
+26/12/03 00:06:48 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 22
+26/12/03 00:06:48 INFO executor.Executor: Running task 6.0 in stage 1.0 (TID 22)
+26/12/03 00:06:48 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:06:48 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:06:59 INFO executor.Executor: Finished task 6.0 in stage 1.0 (TID 22). 1956 bytes result sent to driver
+26/12/03 00:06:59 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 23
+26/12/03 00:06:59 INFO executor.Executor: Running task 7.0 in stage 1.0 (TID 23)
+26/12/03 00:06:59 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:06:59 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:07:10 INFO executor.Executor: Finished task 7.0 in stage 1.0 (TID 23). 1956 bytes result sent to driver
+26/12/03 00:07:10 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 24
+26/12/03 00:07:10 INFO executor.Executor: Running task 8.0 in stage 1.0 (TID 24)
+26/12/03 00:07:10 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:07:10 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:07:21 INFO executor.Executor: Finished task 8.0 in stage 1.0 (TID 24). 1956 bytes result sent to driver
+26/12/03 00:07:21 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 25
+26/12/03 00:07:21 INFO executor.Executor: Running task 9.0 in stage 1.0 (TID 25)
+26/12/03 00:07:21 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:07:21 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:07:36 INFO executor.Executor: Finished task 9.0 in stage 1.0 (TID 25). 1883 bytes result sent to driver
+26/12/03 00:07:36 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 26
+26/12/03 00:07:36 INFO executor.Executor: Running task 10.0 in stage 1.0 (TID 26)
+26/12/03 00:07:36 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:07:36 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:07:49 INFO executor.Executor: Finished task 10.0 in stage 1.0 (TID 26). 1956 bytes result sent to driver
+26/12/03 00:07:49 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 27
+26/12/03 00:07:49 INFO executor.Executor: Running task 11.0 in stage 1.0 (TID 27)
+26/12/03 00:07:49 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:07:49 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:08:02 INFO executor.Executor: Finished task 11.0 in stage 1.0 (TID 27). 1956 bytes result sent to driver
+26/12/03 00:08:02 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 28
+26/12/03 00:08:02 INFO executor.Executor: Running task 12.0 in stage 1.0 (TID 28)
+26/12/03 00:08:02 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:08:02 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:08:15 INFO executor.Executor: Finished task 12.0 in stage 1.0 (TID 28). 1956 bytes result sent to driver
+26/12/03 00:08:15 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 29
+26/12/03 00:08:15 INFO executor.Executor: Running task 13.0 in stage 1.0 (TID 29)
+26/12/03 00:08:15 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:08:15 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:08:27 INFO executor.Executor: Finished task 13.0 in stage 1.0 (TID 29). 1883 bytes result sent to driver
+26/12/03 00:08:27 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 30
+26/12/03 00:08:27 INFO executor.Executor: Running task 14.0 in stage 1.0 (TID 30)
+26/12/03 00:08:27 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:08:27 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:08:39 INFO executor.Executor: Finished task 14.0 in stage 1.0 (TID 30). 1956 bytes result sent to driver
+26/12/03 00:08:39 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 31
+26/12/03 00:08:39 INFO executor.Executor: Running task 15.0 in stage 1.0 (TID 31)
+26/12/03 00:08:39 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:08:39 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:08:50 INFO executor.Executor: Finished task 15.0 in stage 1.0 (TID 31). 1956 bytes result sent to driver
+26/12/03 00:08:50 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 32
+26/12/03 00:08:50 INFO executor.Executor: Running task 0.0 in stage 2.0 (TID 32)
+26/12/03 00:08:50 INFO spark.MapOutputTrackerWorker: Updating epoch to 2 and clearing cache
+26/12/03 00:08:50 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 3
+26/12/03 00:08:50 INFO memory.MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 3.2 KB, free 8.4 GB)
+26/12/03 00:08:50 INFO broadcast.TorrentBroadcast: Reading broadcast variable 3 took 6 ms
+26/12/03 00:08:50 INFO memory.MemoryStore: Block broadcast_3 stored as values in memory (estimated size 6.5 KB, free 8.4 GB)
+26/12/03 00:08:50 INFO spark.MapOutputTrackerWorker: Don't have map outputs for shuffle 3, fetching them
+26/12/03 00:08:50 INFO spark.MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.133.4:39716)
+26/12/03 00:08:50 INFO spark.MapOutputTrackerWorker: Got the output locations
+26/12/03 00:08:50 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:08:50 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:08:56 INFO memory.MemoryStore: Block rdd_6_0 stored as values in memory (estimated size 355.6 MB, free 8.0 GB)
+26/12/03 00:08:56 INFO storage.BlockManager: Found block rdd_6_0 locally
+26/12/03 00:09:11 INFO executor.Executor: Finished task 0.0 in stage 2.0 (TID 32). 3051 bytes result sent to driver
+26/12/03 00:09:11 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 33
+26/12/03 00:09:11 INFO executor.Executor: Running task 1.0 in stage 2.0 (TID 33)
+26/12/03 00:09:11 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:09:11 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:09:17 INFO memory.MemoryStore: Block rdd_6_1 stored as values in memory (estimated size 356.4 MB, free 7.7 GB)
+26/12/03 00:09:17 INFO storage.BlockManager: Found block rdd_6_1 locally
+26/12/03 00:09:30 INFO executor.Executor: Finished task 1.0 in stage 2.0 (TID 33). 2771 bytes result sent to driver
+26/12/03 00:09:30 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 34
+26/12/03 00:09:30 INFO executor.Executor: Running task 2.0 in stage 2.0 (TID 34)
+26/12/03 00:09:30 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:09:30 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:09:35 INFO memory.MemoryStore: Block rdd_6_2 stored as values in memory (estimated size 360.8 MB, free 7.3 GB)
+26/12/03 00:09:35 INFO storage.BlockManager: Found block rdd_6_2 locally
+26/12/03 00:09:47 INFO executor.Executor: Finished task 2.0 in stage 2.0 (TID 34). 2844 bytes result sent to driver
+26/12/03 00:09:47 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 35
+26/12/03 00:09:47 INFO executor.Executor: Running task 3.0 in stage 2.0 (TID 35)
+26/12/03 00:09:47 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:09:47 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:09:54 INFO memory.MemoryStore: Block rdd_6_3 stored as values in memory (estimated size 353.6 MB, free 7.0 GB)
+26/12/03 00:09:54 INFO storage.BlockManager: Found block rdd_6_3 locally
+26/12/03 00:10:07 INFO executor.Executor: Finished task 3.0 in stage 2.0 (TID 35). 2844 bytes result sent to driver
+26/12/03 00:10:07 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 36
+26/12/03 00:10:07 INFO executor.Executor: Running task 4.0 in stage 2.0 (TID 36)
+26/12/03 00:10:07 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:10:07 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:10:12 INFO memory.MemoryStore: Block rdd_6_4 stored as values in memory (estimated size 355.0 MB, free 6.6 GB)
+26/12/03 00:10:12 INFO storage.BlockManager: Found block rdd_6_4 locally
+26/12/03 00:10:25 INFO executor.Executor: Finished task 4.0 in stage 2.0 (TID 36). 2771 bytes result sent to driver
+26/12/03 00:10:25 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 37
+26/12/03 00:10:25 INFO executor.Executor: Running task 5.0 in stage 2.0 (TID 37)
+26/12/03 00:10:25 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:10:25 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:10:32 INFO memory.MemoryStore: Block rdd_6_5 stored as values in memory (estimated size 350.9 MB, free 6.3 GB)
+26/12/03 00:10:32 INFO storage.BlockManager: Found block rdd_6_5 locally
+26/12/03 00:10:49 INFO executor.Executor: Finished task 5.0 in stage 2.0 (TID 37). 2844 bytes result sent to driver
+26/12/03 00:10:49 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 38
+26/12/03 00:10:49 INFO executor.Executor: Running task 6.0 in stage 2.0 (TID 38)
+26/12/03 00:10:49 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:10:49 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:10:55 INFO memory.MemoryStore: Block rdd_6_6 stored as values in memory (estimated size 346.9 MB, free 5.9 GB)
+26/12/03 00:10:55 INFO storage.BlockManager: Found block rdd_6_6 locally
+26/12/03 00:11:11 INFO executor.Executor: Finished task 6.0 in stage 2.0 (TID 38). 2844 bytes result sent to driver
+26/12/03 00:11:11 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 39
+26/12/03 00:11:11 INFO executor.Executor: Running task 7.0 in stage 2.0 (TID 39)
+26/12/03 00:11:11 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:11:11 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:11:17 INFO memory.MemoryStore: Block rdd_6_7 stored as values in memory (estimated size 347.7 MB, free 5.6 GB)
+26/12/03 00:11:17 INFO storage.BlockManager: Found block rdd_6_7 locally
+26/12/03 00:11:33 INFO executor.Executor: Finished task 7.0 in stage 2.0 (TID 39). 2844 bytes result sent to driver
+26/12/03 00:11:33 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 40
+26/12/03 00:11:33 INFO executor.Executor: Running task 8.0 in stage 2.0 (TID 40)
+26/12/03 00:11:33 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:11:33 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:11:39 INFO memory.MemoryStore: Block rdd_6_8 stored as values in memory (estimated size 335.5 MB, free 5.3 GB)
+26/12/03 00:11:39 INFO storage.BlockManager: Found block rdd_6_8 locally
+26/12/03 00:11:51 INFO executor.Executor: Finished task 8.0 in stage 2.0 (TID 40). 2844 bytes result sent to driver
+26/12/03 00:11:51 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 41
+26/12/03 00:11:51 INFO executor.Executor: Running task 9.0 in stage 2.0 (TID 41)
+26/12/03 00:11:51 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:11:51 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:12:02 INFO memory.MemoryStore: Block rdd_6_9 stored as values in memory (estimated size 344.1 MB, free 4.9 GB)
+26/12/03 00:12:02 INFO storage.BlockManager: Found block rdd_6_9 locally
+26/12/03 00:12:13 INFO executor.Executor: Finished task 9.0 in stage 2.0 (TID 41). 2844 bytes result sent to driver
+26/12/03 00:12:13 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 42
+26/12/03 00:12:13 INFO executor.Executor: Running task 10.0 in stage 2.0 (TID 42)
+26/12/03 00:12:13 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:12:13 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:12:18 INFO memory.MemoryStore: Block rdd_6_10 stored as values in memory (estimated size 346.0 MB, free 4.6 GB)
+26/12/03 00:12:18 INFO storage.BlockManager: Found block rdd_6_10 locally
+26/12/03 00:12:29 INFO executor.Executor: Finished task 10.0 in stage 2.0 (TID 42). 2844 bytes result sent to driver
+26/12/03 00:12:29 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 43
+26/12/03 00:12:29 INFO executor.Executor: Running task 11.0 in stage 2.0 (TID 43)
+26/12/03 00:12:29 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:12:29 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:12:34 INFO memory.MemoryStore: Block rdd_6_11 stored as values in memory (estimated size 341.7 MB, free 4.3 GB)
+26/12/03 00:12:34 INFO storage.BlockManager: Found block rdd_6_11 locally
+26/12/03 00:12:46 INFO executor.Executor: Finished task 11.0 in stage 2.0 (TID 43). 2844 bytes result sent to driver
+26/12/03 00:12:46 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 44
+26/12/03 00:12:46 INFO executor.Executor: Running task 12.0 in stage 2.0 (TID 44)
+26/12/03 00:12:46 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:12:46 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:12:52 INFO memory.MemoryStore: Block rdd_6_12 stored as values in memory (estimated size 350.8 MB, free 3.9 GB)
+26/12/03 00:12:52 INFO storage.BlockManager: Found block rdd_6_12 locally
+26/12/03 00:13:07 INFO executor.Executor: Finished task 12.0 in stage 2.0 (TID 44). 2844 bytes result sent to driver
+26/12/03 00:13:07 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 45
+26/12/03 00:13:07 INFO executor.Executor: Running task 13.0 in stage 2.0 (TID 45)
+26/12/03 00:13:07 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:13:07 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:13:14 INFO memory.MemoryStore: Block rdd_6_13 stored as values in memory (estimated size 346.7 MB, free 3.6 GB)
+26/12/03 00:13:14 INFO storage.BlockManager: Found block rdd_6_13 locally
+26/12/03 00:13:28 INFO executor.Executor: Finished task 13.0 in stage 2.0 (TID 45). 2844 bytes result sent to driver
+26/12/03 00:13:28 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 46
+26/12/03 00:13:28 INFO executor.Executor: Running task 14.0 in stage 2.0 (TID 46)
+26/12/03 00:13:28 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:13:28 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:13:37 INFO memory.MemoryStore: Block rdd_6_14 stored as values in memory (estimated size 357.4 MB, free 3.2 GB)
+26/12/03 00:13:37 INFO storage.BlockManager: Found block rdd_6_14 locally
+26/12/03 00:13:53 INFO executor.Executor: Finished task 14.0 in stage 2.0 (TID 46). 2844 bytes result sent to driver
+26/12/03 00:13:53 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 47
+26/12/03 00:13:53 INFO executor.Executor: Running task 15.0 in stage 2.0 (TID 47)
+26/12/03 00:13:53 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:13:53 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:13:59 INFO memory.MemoryStore: Block rdd_6_15 stored as values in memory (estimated size 356.1 MB, free 2.9 GB)
+26/12/03 00:13:59 INFO storage.BlockManager: Found block rdd_6_15 locally
+26/12/03 00:14:26 INFO executor.Executor: Finished task 15.0 in stage 2.0 (TID 47). 2931 bytes result sent to driver
+26/12/03 00:14:26 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 48
+26/12/03 00:14:26 INFO executor.Executor: Running task 0.0 in stage 3.0 (TID 48)
+26/12/03 00:14:26 INFO spark.MapOutputTrackerWorker: Updating epoch to 3 and clearing cache
+26/12/03 00:14:26 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 4
+26/12/03 00:14:26 INFO memory.MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 3.4 KB, free 2.9 GB)
+26/12/03 00:14:26 INFO broadcast.TorrentBroadcast: Reading broadcast variable 4 took 21 ms
+26/12/03 00:14:26 INFO memory.MemoryStore: Block broadcast_4 stored as values in memory (estimated size 6.8 KB, free 2.9 GB)
+26/12/03 00:14:26 INFO storage.BlockManager: Found block rdd_6_0 locally
+26/12/03 00:14:26 INFO spark.MapOutputTrackerWorker: Don't have map outputs for shuffle 2, fetching them
+26/12/03 00:14:26 INFO spark.MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.133.4:39716)
+26/12/03 00:14:26 INFO spark.MapOutputTrackerWorker: Got the output locations
+26/12/03 00:14:26 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:14:26 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:14:50 INFO executor.Executor: Finished task 0.0 in stage 3.0 (TID 48). 2864 bytes result sent to driver
+26/12/03 00:14:51 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 49
+26/12/03 00:14:51 INFO executor.Executor: Running task 1.0 in stage 3.0 (TID 49)
+26/12/03 00:14:51 INFO storage.BlockManager: Found block rdd_6_1 locally
+26/12/03 00:14:51 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:14:51 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:15:06 INFO executor.Executor: Finished task 1.0 in stage 3.0 (TID 49). 2043 bytes result sent to driver
+26/12/03 00:15:06 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 50
+26/12/03 00:15:06 INFO executor.Executor: Running task 2.0 in stage 3.0 (TID 50)
+26/12/03 00:15:06 INFO storage.BlockManager: Found block rdd_6_2 locally
+26/12/03 00:15:06 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:15:06 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:15:19 INFO executor.Executor: Finished task 2.0 in stage 3.0 (TID 50). 2116 bytes result sent to driver
+26/12/03 00:15:19 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 51
+26/12/03 00:15:19 INFO executor.Executor: Running task 3.0 in stage 3.0 (TID 51)
+26/12/03 00:15:19 INFO storage.BlockManager: Found block rdd_6_3 locally
+26/12/03 00:15:19 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:15:19 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:15:30 INFO executor.Executor: Finished task 3.0 in stage 3.0 (TID 51). 2116 bytes result sent to driver
+26/12/03 00:15:30 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 52
+26/12/03 00:15:30 INFO executor.Executor: Running task 4.0 in stage 3.0 (TID 52)
+26/12/03 00:15:30 INFO storage.BlockManager: Found block rdd_6_4 locally
+26/12/03 00:15:30 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:15:30 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:15:43 INFO executor.Executor: Finished task 4.0 in stage 3.0 (TID 52). 2043 bytes result sent to driver
+26/12/03 00:15:43 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 53
+26/12/03 00:15:43 INFO executor.Executor: Running task 5.0 in stage 3.0 (TID 53)
+26/12/03 00:15:43 INFO storage.BlockManager: Found block rdd_6_5 locally
+26/12/03 00:15:43 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:15:43 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:15:58 INFO executor.Executor: Finished task 5.0 in stage 3.0 (TID 53). 2203 bytes result sent to driver
+26/12/03 00:15:59 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 54
+26/12/03 00:15:59 INFO executor.Executor: Running task 6.0 in stage 3.0 (TID 54)
+26/12/03 00:15:59 INFO storage.BlockManager: Found block rdd_6_6 locally
+26/12/03 00:15:59 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:15:59 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:16:10 INFO executor.Executor: Finished task 6.0 in stage 3.0 (TID 54). 2116 bytes result sent to driver
+26/12/03 00:16:10 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 55
+26/12/03 00:16:10 INFO executor.Executor: Running task 7.0 in stage 3.0 (TID 55)
+26/12/03 00:16:10 INFO storage.BlockManager: Found block rdd_6_7 locally
+26/12/03 00:16:10 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:16:10 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:16:21 INFO executor.Executor: Finished task 7.0 in stage 3.0 (TID 55). 2116 bytes result sent to driver
+26/12/03 00:16:21 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 56
+26/12/03 00:16:21 INFO executor.Executor: Running task 8.0 in stage 3.0 (TID 56)
+26/12/03 00:16:21 INFO storage.BlockManager: Found block rdd_6_8 locally
+26/12/03 00:16:21 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:16:21 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:16:34 INFO executor.Executor: Finished task 8.0 in stage 3.0 (TID 56). 2043 bytes result sent to driver
+26/12/03 00:16:34 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 57
+26/12/03 00:16:34 INFO executor.Executor: Running task 9.0 in stage 3.0 (TID 57)
+26/12/03 00:16:34 INFO storage.BlockManager: Found block rdd_6_9 locally
+26/12/03 00:16:34 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:16:34 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:16:47 INFO executor.Executor: Finished task 9.0 in stage 3.0 (TID 57). 2116 bytes result sent to driver
+26/12/03 00:16:47 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 58
+26/12/03 00:16:47 INFO executor.Executor: Running task 10.0 in stage 3.0 (TID 58)
+26/12/03 00:16:47 INFO storage.BlockManager: Found block rdd_6_10 locally
+26/12/03 00:16:47 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:16:47 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:16:58 INFO executor.Executor: Finished task 10.0 in stage 3.0 (TID 58). 2116 bytes result sent to driver
+26/12/03 00:16:58 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 59
+26/12/03 00:16:58 INFO executor.Executor: Running task 11.0 in stage 3.0 (TID 59)
+26/12/03 00:16:58 INFO storage.BlockManager: Found block rdd_6_11 locally
+26/12/03 00:16:58 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:16:58 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:17:10 INFO executor.Executor: Finished task 11.0 in stage 3.0 (TID 59). 2130 bytes result sent to driver
+26/12/03 00:17:10 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 60
+26/12/03 00:17:10 INFO executor.Executor: Running task 12.0 in stage 3.0 (TID 60)
+26/12/03 00:17:10 INFO storage.BlockManager: Found block rdd_6_12 locally
+26/12/03 00:17:10 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:17:10 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:17:22 INFO executor.Executor: Finished task 12.0 in stage 3.0 (TID 60). 2116 bytes result sent to driver
+26/12/03 00:17:22 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 61
+26/12/03 00:17:22 INFO executor.Executor: Running task 13.0 in stage 3.0 (TID 61)
+26/12/03 00:17:22 INFO storage.BlockManager: Found block rdd_6_13 locally
+26/12/03 00:17:22 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:17:22 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:17:35 INFO executor.Executor: Finished task 13.0 in stage 3.0 (TID 61). 2116 bytes result sent to driver
+26/12/03 00:17:35 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 62
+26/12/03 00:17:35 INFO executor.Executor: Running task 14.0 in stage 3.0 (TID 62)
+26/12/03 00:17:35 INFO storage.BlockManager: Found block rdd_6_14 locally
+26/12/03 00:17:35 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:17:35 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:17:46 INFO executor.Executor: Finished task 14.0 in stage 3.0 (TID 62). 2116 bytes result sent to driver
+26/12/03 00:17:46 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 63
+26/12/03 00:17:46 INFO executor.Executor: Running task 15.0 in stage 3.0 (TID 63)
+26/12/03 00:17:46 INFO storage.BlockManager: Found block rdd_6_15 locally
+26/12/03 00:17:46 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:17:46 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:17:58 INFO executor.Executor: Finished task 15.0 in stage 3.0 (TID 63). 2043 bytes result sent to driver
+26/12/03 00:17:58 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 64
+26/12/03 00:17:58 INFO executor.Executor: Running task 0.0 in stage 4.0 (TID 64)
+26/12/03 00:17:58 INFO spark.MapOutputTrackerWorker: Updating epoch to 4 and clearing cache
+26/12/03 00:17:58 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 5
+26/12/03 00:17:58 INFO memory.MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 3.4 KB, free 2.9 GB)
+26/12/03 00:17:58 INFO broadcast.TorrentBroadcast: Reading broadcast variable 5 took 14 ms
+26/12/03 00:17:58 INFO memory.MemoryStore: Block broadcast_5 stored as values in memory (estimated size 6.8 KB, free 2.9 GB)
+26/12/03 00:17:58 INFO storage.BlockManager: Found block rdd_6_0 locally
+26/12/03 00:17:58 INFO spark.MapOutputTrackerWorker: Don't have map outputs for shuffle 1, fetching them
+26/12/03 00:17:58 INFO spark.MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.133.4:39716)
+26/12/03 00:17:58 INFO spark.MapOutputTrackerWorker: Got the output locations
+26/12/03 00:17:58 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:17:58 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:18:11 INFO executor.Executor: Finished task 0.0 in stage 4.0 (TID 64). 2937 bytes result sent to driver
+26/12/03 00:18:11 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 65
+26/12/03 00:18:11 INFO executor.Executor: Running task 1.0 in stage 4.0 (TID 65)
+26/12/03 00:18:11 INFO storage.BlockManager: Found block rdd_6_1 locally
+26/12/03 00:18:11 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:18:11 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:18:22 INFO executor.Executor: Finished task 1.0 in stage 4.0 (TID 65). 2116 bytes result sent to driver
+26/12/03 00:18:22 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 66
+26/12/03 00:18:22 INFO executor.Executor: Running task 2.0 in stage 4.0 (TID 66)
+26/12/03 00:18:22 INFO storage.BlockManager: Found block rdd_6_2 locally
+26/12/03 00:18:22 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:18:22 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:18:35 INFO executor.Executor: Finished task 2.0 in stage 4.0 (TID 66). 2043 bytes result sent to driver
+26/12/03 00:18:35 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 67
+26/12/03 00:18:35 INFO executor.Executor: Running task 3.0 in stage 4.0 (TID 67)
+26/12/03 00:18:35 INFO storage.BlockManager: Found block rdd_6_3 locally
+26/12/03 00:18:35 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:18:35 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:18:47 INFO executor.Executor: Finished task 3.0 in stage 4.0 (TID 67). 2203 bytes result sent to driver
+26/12/03 00:18:47 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 68
+26/12/03 00:18:47 INFO executor.Executor: Running task 4.0 in stage 4.0 (TID 68)
+26/12/03 00:18:47 INFO storage.BlockManager: Found block rdd_6_4 locally
+26/12/03 00:18:47 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:18:47 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:18:58 INFO executor.Executor: Finished task 4.0 in stage 4.0 (TID 68). 2116 bytes result sent to driver
+26/12/03 00:18:58 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 69
+26/12/03 00:18:58 INFO executor.Executor: Running task 5.0 in stage 4.0 (TID 69)
+26/12/03 00:18:58 INFO storage.BlockManager: Found block rdd_6_5 locally
+26/12/03 00:18:58 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:18:58 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:19:10 INFO executor.Executor: Finished task 5.0 in stage 4.0 (TID 69). 2043 bytes result sent to driver
+26/12/03 00:19:10 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 70
+26/12/03 00:19:10 INFO executor.Executor: Running task 6.0 in stage 4.0 (TID 70)
+26/12/03 00:19:10 INFO storage.BlockManager: Found block rdd_6_6 locally
+26/12/03 00:19:10 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:19:10 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:19:21 INFO executor.Executor: Finished task 6.0 in stage 4.0 (TID 70). 2116 bytes result sent to driver
+26/12/03 00:19:21 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 71
+26/12/03 00:19:21 INFO executor.Executor: Running task 7.0 in stage 4.0 (TID 71)
+26/12/03 00:19:21 INFO storage.BlockManager: Found block rdd_6_7 locally
+26/12/03 00:19:21 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:19:21 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:19:32 INFO executor.Executor: Finished task 7.0 in stage 4.0 (TID 71). 2116 bytes result sent to driver
+26/12/03 00:19:32 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 72
+26/12/03 00:19:32 INFO executor.Executor: Running task 8.0 in stage 4.0 (TID 72)
+26/12/03 00:19:32 INFO storage.BlockManager: Found block rdd_6_8 locally
+26/12/03 00:19:32 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:19:32 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:19:44 INFO executor.Executor: Finished task 8.0 in stage 4.0 (TID 72). 2043 bytes result sent to driver
+26/12/03 00:19:44 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 73
+26/12/03 00:19:44 INFO executor.Executor: Running task 9.0 in stage 4.0 (TID 73)
+26/12/03 00:19:44 INFO storage.BlockManager: Found block rdd_6_9 locally
+26/12/03 00:19:44 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:19:44 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:19:55 INFO executor.Executor: Finished task 9.0 in stage 4.0 (TID 73). 2116 bytes result sent to driver
+26/12/03 00:19:55 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 74
+26/12/03 00:19:55 INFO executor.Executor: Running task 10.0 in stage 4.0 (TID 74)
+26/12/03 00:19:55 INFO storage.BlockManager: Found block rdd_6_10 locally
+26/12/03 00:19:55 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:19:55 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:20:06 INFO executor.Executor: Finished task 10.0 in stage 4.0 (TID 74). 2116 bytes result sent to driver
+26/12/03 00:20:06 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 75
+26/12/03 00:20:06 INFO executor.Executor: Running task 11.0 in stage 4.0 (TID 75)
+26/12/03 00:20:06 INFO storage.BlockManager: Found block rdd_6_11 locally
+26/12/03 00:20:06 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:20:06 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:20:18 INFO executor.Executor: Finished task 11.0 in stage 4.0 (TID 75). 2043 bytes result sent to driver
+26/12/03 00:20:18 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 76
+26/12/03 00:20:18 INFO executor.Executor: Running task 12.0 in stage 4.0 (TID 76)
+26/12/03 00:20:18 INFO storage.BlockManager: Found block rdd_6_12 locally
+26/12/03 00:20:18 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:20:18 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:20:30 INFO executor.Executor: Finished task 12.0 in stage 4.0 (TID 76). 2116 bytes result sent to driver
+26/12/03 00:20:30 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 77
+26/12/03 00:20:30 INFO executor.Executor: Running task 13.0 in stage 4.0 (TID 77)
+26/12/03 00:20:30 INFO storage.BlockManager: Found block rdd_6_13 locally
+26/12/03 00:20:30 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:20:30 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:20:41 INFO executor.Executor: Finished task 13.0 in stage 4.0 (TID 77). 2116 bytes result sent to driver
+26/12/03 00:20:41 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 78
+26/12/03 00:20:41 INFO executor.Executor: Running task 14.0 in stage 4.0 (TID 78)
+26/12/03 00:20:41 INFO storage.BlockManager: Found block rdd_6_14 locally
+26/12/03 00:20:41 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:20:41 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:20:53 INFO executor.Executor: Finished task 14.0 in stage 4.0 (TID 78). 2043 bytes result sent to driver
+26/12/03 00:20:53 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 79
+26/12/03 00:20:53 INFO executor.Executor: Running task 15.0 in stage 4.0 (TID 79)
+26/12/03 00:20:53 INFO storage.BlockManager: Found block rdd_6_15 locally
+26/12/03 00:20:53 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:20:53 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:21:06 INFO executor.Executor: Finished task 15.0 in stage 4.0 (TID 79). 2116 bytes result sent to driver
+26/12/03 00:21:06 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 80
+26/12/03 00:21:06 INFO executor.Executor: Running task 0.0 in stage 5.0 (TID 80)
+26/12/03 00:21:06 INFO spark.MapOutputTrackerWorker: Updating epoch to 5 and clearing cache
+26/12/03 00:21:06 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 6
+26/12/03 00:21:06 INFO memory.MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 26.9 KB, free 2.9 GB)
+26/12/03 00:21:06 INFO broadcast.TorrentBroadcast: Reading broadcast variable 6 took 12 ms
+26/12/03 00:21:06 INFO memory.MemoryStore: Block broadcast_6 stored as values in memory (estimated size 73.7 KB, free 2.9 GB)
+26/12/03 00:21:06 INFO spark.MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/12/03 00:21:06 INFO spark.MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.133.4:39716)
+26/12/03 00:21:06 INFO spark.MapOutputTrackerWorker: Got the output locations
+26/12/03 00:21:06 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:06 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:07 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:07 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000000_80' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000000
+26/12/03 00:21:07 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000000_80: Committed
+26/12/03 00:21:07 INFO executor.Executor: Finished task 0.0 in stage 5.0 (TID 80). 2542 bytes result sent to driver
+26/12/03 00:21:07 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 81
+26/12/03 00:21:07 INFO executor.Executor: Running task 1.0 in stage 5.0 (TID 81)
+26/12/03 00:21:07 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:07 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:08 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:08 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000001_81' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000001
+26/12/03 00:21:08 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000001_81: Committed
+26/12/03 00:21:08 INFO executor.Executor: Finished task 1.0 in stage 5.0 (TID 81). 1721 bytes result sent to driver
+26/12/03 00:21:08 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 82
+26/12/03 00:21:08 INFO executor.Executor: Running task 2.0 in stage 5.0 (TID 82)
+26/12/03 00:21:08 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:08 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:21:09 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:10 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000002_82' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000002
+26/12/03 00:21:10 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000002_82: Committed
+26/12/03 00:21:10 INFO executor.Executor: Finished task 2.0 in stage 5.0 (TID 82). 1794 bytes result sent to driver
+26/12/03 00:21:10 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 83
+26/12/03 00:21:10 INFO executor.Executor: Running task 3.0 in stage 5.0 (TID 83)
+26/12/03 00:21:10 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:10 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:21:11 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:11 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000003_83' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000003
+26/12/03 00:21:11 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000003_83: Committed
+26/12/03 00:21:11 INFO executor.Executor: Finished task 3.0 in stage 5.0 (TID 83). 1721 bytes result sent to driver
+26/12/03 00:21:11 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 84
+26/12/03 00:21:11 INFO executor.Executor: Running task 4.0 in stage 5.0 (TID 84)
+26/12/03 00:21:11 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:11 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:12 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:12 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000004_84' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000004
+26/12/03 00:21:12 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000004_84: Committed
+26/12/03 00:21:12 INFO executor.Executor: Finished task 4.0 in stage 5.0 (TID 84). 1721 bytes result sent to driver
+26/12/03 00:21:12 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 85
+26/12/03 00:21:12 INFO executor.Executor: Running task 5.0 in stage 5.0 (TID 85)
+26/12/03 00:21:12 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:12 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:13 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:13 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000005_85' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000005
+26/12/03 00:21:13 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000005_85: Committed
+26/12/03 00:21:13 INFO executor.Executor: Finished task 5.0 in stage 5.0 (TID 85). 1721 bytes result sent to driver
+26/12/03 00:21:13 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 86
+26/12/03 00:21:13 INFO executor.Executor: Running task 6.0 in stage 5.0 (TID 86)
+26/12/03 00:21:13 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:13 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:14 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:14 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000006_86' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000006
+26/12/03 00:21:14 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000006_86: Committed
+26/12/03 00:21:14 INFO executor.Executor: Finished task 6.0 in stage 5.0 (TID 86). 1721 bytes result sent to driver
+26/12/03 00:21:14 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 87
+26/12/03 00:21:14 INFO executor.Executor: Running task 7.0 in stage 5.0 (TID 87)
+26/12/03 00:21:14 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:14 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:15 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:15 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000007_87' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000007
+26/12/03 00:21:15 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000007_87: Committed
+26/12/03 00:21:15 INFO executor.Executor: Finished task 7.0 in stage 5.0 (TID 87). 1794 bytes result sent to driver
+26/12/03 00:21:15 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 88
+26/12/03 00:21:15 INFO executor.Executor: Running task 8.0 in stage 5.0 (TID 88)
+26/12/03 00:21:15 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:15 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:16 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:16 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000008_88' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000008
+26/12/03 00:21:16 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000008_88: Committed
+26/12/03 00:21:16 INFO executor.Executor: Finished task 8.0 in stage 5.0 (TID 88). 1721 bytes result sent to driver
+26/12/03 00:21:16 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 89
+26/12/03 00:21:16 INFO executor.Executor: Running task 9.0 in stage 5.0 (TID 89)
+26/12/03 00:21:16 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:16 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:17 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:17 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000009_89' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000009
+26/12/03 00:21:17 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000009_89: Committed
+26/12/03 00:21:17 INFO executor.Executor: Finished task 9.0 in stage 5.0 (TID 89). 1721 bytes result sent to driver
+26/12/03 00:21:17 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 90
+26/12/03 00:21:17 INFO executor.Executor: Running task 10.0 in stage 5.0 (TID 90)
+26/12/03 00:21:17 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:17 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:18 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:18 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000010_90' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000010
+26/12/03 00:21:18 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000010_90: Committed
+26/12/03 00:21:18 INFO executor.Executor: Finished task 10.0 in stage 5.0 (TID 90). 1721 bytes result sent to driver
+26/12/03 00:21:18 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 91
+26/12/03 00:21:18 INFO executor.Executor: Running task 11.0 in stage 5.0 (TID 91)
+26/12/03 00:21:18 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:18 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:19 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:19 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000011_91' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000011
+26/12/03 00:21:19 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000011_91: Committed
+26/12/03 00:21:19 INFO executor.Executor: Finished task 11.0 in stage 5.0 (TID 91). 1721 bytes result sent to driver
+26/12/03 00:21:19 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 92
+26/12/03 00:21:19 INFO executor.Executor: Running task 12.0 in stage 5.0 (TID 92)
+26/12/03 00:21:19 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:19 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:20 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:21 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000012_92' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000012
+26/12/03 00:21:21 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000012_92: Committed
+26/12/03 00:21:21 INFO executor.Executor: Finished task 12.0 in stage 5.0 (TID 92). 1794 bytes result sent to driver
+26/12/03 00:21:21 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 93
+26/12/03 00:21:21 INFO executor.Executor: Running task 13.0 in stage 5.0 (TID 93)
+26/12/03 00:21:21 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:21 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:21 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:22 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000013_93' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000013
+26/12/03 00:21:22 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000013_93: Committed
+26/12/03 00:21:22 INFO executor.Executor: Finished task 13.0 in stage 5.0 (TID 93). 1721 bytes result sent to driver
+26/12/03 00:21:22 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 94
+26/12/03 00:21:22 INFO executor.Executor: Running task 14.0 in stage 5.0 (TID 94)
+26/12/03 00:21:22 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:22 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/03 00:21:23 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:23 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000014_94' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000014
+26/12/03 00:21:23 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000014_94: Committed
+26/12/03 00:21:23 INFO executor.Executor: Finished task 14.0 in stage 5.0 (TID 94). 1721 bytes result sent to driver
+26/12/03 00:21:23 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 95
+26/12/03 00:21:23 INFO executor.Executor: Running task 15.0 in stage 5.0 (TID 95)
+26/12/03 00:21:23 INFO storage.ShuffleBlockFetcherIterator: Getting 16 non-empty blocks out of 16 blocks
+26/12/03 00:21:23 INFO storage.ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/03 00:21:24 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 00:21:24 INFO output.FileOutputCommitter: Saved output of task 'attempt_202612022354_0005_m_000015_95' to hdfs://ubuntu:9000/HiBench/Pagerank/Output-fig6a/_temporary/0/task_202612022354_0005_m_000015
+26/12/03 00:21:24 INFO mapred.SparkHadoopMapRedUtil: attempt_202612022354_0005_m_000015_95: Committed
+26/12/03 00:21:24 INFO executor.Executor: Finished task 15.0 in stage 5.0 (TID 95). 1721 bytes result sent to driver
+26/12/03 00:21:24 INFO executor.CoarseGrainedExecutorBackend: Driver commanded a shutdown
+26/12/03 00:21:24 INFO executor.CoarseGrainedExecutorBackend: Driver from 192.168.133.4:39716 disconnected during shutdown
+26/12/03 00:21:24 INFO executor.CoarseGrainedExecutorBackend: Driver from 192.168.133.4:39716 disconnected during shutdown
+26/12/03 00:21:25 INFO memory.MemoryStore: MemoryStore cleared
+26/12/03 00:21:25 INFO storage.BlockManager: BlockManager stopped
+26/12/03 00:21:25 INFO util.ShutdownHookManager: Shutdown hook called
+26/12/03 00:21:25 INFO util.ShutdownHookManager: Deleting directory /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0102/spark-eb8544d6-a83b-4dc3-b3a0-eb5419152384

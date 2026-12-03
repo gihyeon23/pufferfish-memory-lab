@@ -1,0 +1,88 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/inuos/hadoop-data/nm-local-dir/usercache/inuos/filecache/14/__spark_libs__611053709065408557.zip/slf4j-log4j12-1.7.16.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/local/hadoop-2.4.0/share/hadoop/common/lib/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+26/12/02 23:59:38 INFO executor.CoarseGrainedExecutorBackend: Started daemon with process name: 10@ubuntu
+26/12/02 23:59:38 INFO util.SignalUtils: Registered signal handler for TERM
+26/12/02 23:59:38 INFO util.SignalUtils: Registered signal handler for HUP
+26/12/02 23:59:38 INFO util.SignalUtils: Registered signal handler for INT
+26/12/02 23:59:39 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing view acls to: root,inuos
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing modify acls to: root,inuos
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/02 23:59:39 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(root, inuos); groups with view permissions: Set(); users  with modify permissions: Set(root, inuos); groups with modify permissions: Set()
+26/12/02 23:59:39 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:46464 after 136 ms (0 ms spent in bootstraps)
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing view acls to: root,inuos
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing modify acls to: root,inuos
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/02 23:59:39 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/02 23:59:39 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(root, inuos); groups with view permissions: Set(); users  with modify permissions: Set(root, inuos); groups with modify permissions: Set()
+26/12/02 23:59:39 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:46464 after 4 ms (0 ms spent in bootstraps)
+26/12/02 23:59:39 INFO storage.DiskBlockManager: Created local directory at /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/blockmgr-42adf11d-dd33-4744-8915-4e23d270af58
+26/12/02 23:59:39 INFO memory.MemoryStore: MemoryStore started with capacity 8.4 GB
+26/12/02 23:59:40 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.133.4:46464
+26/12/02 23:59:40 INFO executor.CoarseGrainedExecutorBackend: Successfully registered with driver
+26/12/02 23:59:40 INFO executor.Executor: Starting executor ID 2 on host ubuntu
+26/12/02 23:59:40 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35500.
+26/12/02 23:59:40 INFO netty.NettyBlockTransferService: Server created on ubuntu:35500
+26/12/02 23:59:40 INFO storage.BlockManagerMaster: Registering BlockManager BlockManagerId(2, ubuntu, 35500)
+26/12/02 23:59:40 INFO storage.BlockManagerMaster: Registered BlockManager BlockManagerId(2, ubuntu, 35500)
+26/12/02 23:59:40 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 18
+26/12/02 23:59:40 INFO executor.Executor: Running task 17.1 in stage 0.0 (TID 18)
+26/12/02 23:59:40 INFO executor.Executor: Fetching spark://192.168.133.4:46464/jars/sparkbench-assembly-6.0-dist.jar with timestamp 1796273671671
+26/12/02 23:59:40 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:46464 after 1 ms (0 ms spent in bootstraps)
+26/12/02 23:59:40 INFO util.Utils: Fetching spark://192.168.133.4:46464/jars/sparkbench-assembly-6.0-dist.jar to /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/spark-f7da2dee-bdd3-4d59-a714-c549690828c3/fetchFileTemp5001452137852807537.tmp
+26/12/02 23:59:40 INFO util.Utils: Copying /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/spark-f7da2dee-bdd3-4d59-a714-c549690828c3/-15741604981796273671671_cache to /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/container_1794543422643_0104_01_000003/./sparkbench-assembly-6.0-dist.jar
+26/12/02 23:59:41 INFO executor.Executor: Adding file:/home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/container_1794543422643_0104_01_000003/./sparkbench-assembly-6.0-dist.jar to class loader
+26/12/02 23:59:41 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 1
+26/12/02 23:59:41 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:45582 after 1 ms (0 ms spent in bootstraps)
+26/12/02 23:59:41 INFO memory.MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 2.0 KB, free 8.4 GB)
+26/12/02 23:59:41 INFO broadcast.TorrentBroadcast: Reading broadcast variable 1 took 104 ms
+26/12/02 23:59:41 INFO memory.MemoryStore: Block broadcast_1 stored as values in memory (estimated size 3.4 KB, free 8.4 GB)
+26/12/02 23:59:41 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:939524096+134217728
+26/12/02 23:59:41 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 0
+26/12/02 23:59:41 INFO memory.MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 23.3 KB, free 8.4 GB)
+26/12/02 23:59:41 INFO broadcast.TorrentBroadcast: Reading broadcast variable 0 took 14 ms
+26/12/02 23:59:41 INFO memory.MemoryStore: Block broadcast_0 stored as values in memory (estimated size 294.8 KB, free 8.4 GB)
+26/12/02 23:59:42 INFO Configuration.deprecation: mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+26/12/02 23:59:42 INFO Configuration.deprecation: mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+26/12/02 23:59:42 INFO Configuration.deprecation: mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+26/12/02 23:59:42 INFO Configuration.deprecation: mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+26/12/02 23:59:42 INFO Configuration.deprecation: mapred.job.id is deprecated. Instead, use mapreduce.job.id
+26/12/02 23:59:44 INFO memory.MemoryStore: Block rdd_2_17 stored as values in memory (estimated size 124.9 MB, free 8.2 GB)
+26/12/02 23:59:44 INFO executor.Executor: Finished task 17.1 in stage 0.0 (TID 18). 2068 bytes result sent to driver
+26/12/02 23:59:44 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 19
+26/12/02 23:59:44 INFO executor.Executor: Running task 18.0 in stage 0.0 (TID 19)
+26/12/02 23:59:44 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:1073741824+134217728
+26/12/02 23:59:47 INFO memory.MemoryStore: Block rdd_2_18 stored as values in memory (estimated size 124.9 MB, free 8.1 GB)
+26/12/02 23:59:47 INFO executor.Executor: Finished task 18.0 in stage 0.0 (TID 19). 1755 bytes result sent to driver
+26/12/02 23:59:47 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 20
+26/12/02 23:59:47 INFO executor.Executor: Running task 19.0 in stage 0.0 (TID 20)
+26/12/02 23:59:47 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:1207959552+77276906
+26/12/02 23:59:48 INFO memory.MemoryStore: Block rdd_2_19 stored as values in memory (estimated size 71.9 MB, free 8.0 GB)
+26/12/02 23:59:48 INFO executor.Executor: Finished task 19.0 in stage 0.0 (TID 20). 1755 bytes result sent to driver
+26/12/02 23:59:48 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 21
+26/12/02 23:59:48 INFO executor.Executor: Running task 20.0 in stage 0.0 (TID 21)
+26/12/02 23:59:49 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:0+134217728
+26/12/03 00:00:15 INFO memory.MemoryStore: Block rdd_2_20 stored as values in memory (estimated size 124.9 MB, free 7.9 GB)
+26/12/03 00:00:15 INFO executor.Executor: Finished task 20.0 in stage 0.0 (TID 21). 1755 bytes result sent to driver
+26/12/03 00:00:15 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 22
+26/12/03 00:00:15 INFO executor.Executor: Running task 21.0 in stage 0.0 (TID 22)
+26/12/03 00:00:15 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:134217728+134217728
+26/12/03 00:00:18 INFO memory.MemoryStore: Block rdd_2_21 stored as values in memory (estimated size 124.9 MB, free 7.8 GB)
+26/12/03 00:00:18 INFO executor.Executor: Finished task 21.0 in stage 0.0 (TID 22). 1682 bytes result sent to driver
+26/12/03 00:00:18 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 23
+26/12/03 00:00:18 INFO executor.Executor: Running task 22.0 in stage 0.0 (TID 23)
+26/12/03 00:00:18 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:268435456+134217728
+26/12/03 00:00:27 INFO memory.MemoryStore: Block rdd_2_22 stored as values in memory (estimated size 124.9 MB, free 7.7 GB)
+26/12/03 00:00:27 INFO executor.Executor: Finished task 22.0 in stage 0.0 (TID 23). 1755 bytes result sent to driver
+26/12/03 00:00:27 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 24
+26/12/03 00:00:27 INFO executor.Executor: Running task 23.0 in stage 0.0 (TID 24)
+26/12/03 00:00:27 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:402653184+134217728
+26/12/03 00:00:56 INFO memory.MemoryStore: Block rdd_2_23 stored as values in memory (estimated size 124.9 MB, free 7.6 GB)
+26/12/03 00:00:56 INFO executor.Executor: Finished task 23.0 in stage 0.0 (TID 24). 1755 bytes result sent to driver
+26/12/03 00:00:56 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 25
+26/12/03 00:00:56 INFO executor.Executor: Running task 24.0 in stage 0.0 (TID 25)
+26/12/03 00:00:56 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:536870912+134217728
