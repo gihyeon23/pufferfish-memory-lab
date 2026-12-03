@@ -1,0 +1,7 @@
+interval=0s cores=1 start=2026-12-03 11:14:43
+11:14:43 submit fig6a-pr
+11:14:48 submit fig6a-km1
+11:14:54 submit fig6a-km2
+11:28:24 end fig6a-km1 exit=0 sec=816
+11:42:25 end fig6a-pr exit=0 sec=1662
+11:47:11 end fig6a-km2 exit=0 sec=1937
