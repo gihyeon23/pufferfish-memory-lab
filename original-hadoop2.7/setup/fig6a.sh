@@ -8,10 +8,12 @@
 # usage: bash fig6a.sh [간격초]   (기본 120) → ~/hibench-logs/fig6a-<시각>/ — 0이면 앞 job이 앱 ID를 받자마자 다음 제출
 #        CORES=4 bash fig6a.sh 0   — executor 코어 수 (기본 1, x86 steps/08)
 #        ONLY=pr bash fig6a.sh 0   — 단독 실행 (pr 또는 km, x86 steps/17 G)
+#        SPARK_EXTRA="--conf spark.network.timeout=600s" bash fig6a.sh 0   — spark-submit 추가 옵션 (x86 steps/18)
 set -e
 IV=${1:-120}
 CORES=${CORES:-1}
 ONLY=${ONLY:-}
+SPARK_EXTRA=${SPARK_EXTRA:-}
 HERE=$(cd "$(dirname "$0")" && pwd)
 H=/opt/HiBench-6.0
 S=/opt/spark-2.0.1-bin-hadoop2.7
@@ -30,7 +32,7 @@ submit() {  # submit <이름> <workload> <클래스> <인자...>
     s=$(date +%s); rc=0; echo "$(date +%T) submit $name" >> $OUT/events.log
     $S/bin/spark-submit --properties-file $H/report/$w/spark/conf/sparkbench/spark.conf \
       --name $name --class $cls --master yarn-client \
-      --num-executors 1 --executor-cores $CORES --executor-memory 1g $JAR "$@" > $OUT/$name.log 2>&1 || rc=$?
+      --num-executors 1 --executor-cores $CORES --executor-memory 1g $SPARK_EXTRA $JAR "$@" > $OUT/$name.log 2>&1 || rc=$?
     echo "$(date +%T) end $name exit=$rc sec=$(( $(date +%s) - s ))" >> $OUT/events.log ) &
 }
 
