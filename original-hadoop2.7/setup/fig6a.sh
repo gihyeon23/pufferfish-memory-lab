@@ -9,11 +9,13 @@
 #        CORES=4 bash fig6a.sh 0   — executor 코어 수 (기본 1, x86 steps/08)
 #        ONLY=pr bash fig6a.sh 0   — 단독 실행 (pr 또는 km, x86 steps/17 G)
 #        SPARK_EXTRA="--conf spark.network.timeout=600s" bash fig6a.sh 0   — spark-submit 추가 옵션 (x86 steps/18)
+#        GC_LOG=1 bash fig6a.sh 0   — executor GC 로그 (yarn userlogs stdout, x86 steps/18)
 set -e
 IV=${1:-120}
 CORES=${CORES:-1}
 ONLY=${ONLY:-}
 SPARK_EXTRA=${SPARK_EXTRA:-}
+GCOPT=(); [ -n "${GC_LOG:-}" ] && GCOPT=(--conf "spark.executor.extraJavaOptions=-verbose:gc -XX:+PrintGCDetails -XX:+PrintGCDateStamps")
 HERE=$(cd "$(dirname "$0")" && pwd)
 H=/opt/HiBench-6.0
 S=/opt/spark-2.0.1-bin-hadoop2.7
@@ -32,7 +34,7 @@ submit() {  # submit <이름> <workload> <클래스> <인자...>
     s=$(date +%s); rc=0; echo "$(date +%T) submit $name" >> $OUT/events.log
     $S/bin/spark-submit --properties-file $H/report/$w/spark/conf/sparkbench/spark.conf \
       --name $name --class $cls --master yarn-client \
-      --num-executors 1 --executor-cores $CORES --executor-memory 1g $SPARK_EXTRA $JAR "$@" > $OUT/$name.log 2>&1 || rc=$?
+      --num-executors 1 --executor-cores $CORES --executor-memory 1g $SPARK_EXTRA "${GCOPT[@]}" $JAR "$@" > $OUT/$name.log 2>&1 || rc=$?
     echo "$(date +%T) end $name exit=$rc sec=$(( $(date +%s) - s ))" >> $OUT/events.log ) &
 }
 
