@@ -73,3 +73,15 @@
 - **추측**
   - KM1 과다 = (a) 초반 puff에서 이미 36% + (b) 첫 kill 뒤 몰아받기. K6는 (b)만 없앰
   - 논문 KM은 오래 억눌려도 executor가 안 죽음 → suspend 방식이나 Spark timeout 설정이 우리와 다를 가능성
+
+## 4. 근거 보강 (논문·외부, 2026-12-03)
+
+| 항목 | 근거 | 우리 |
+|---|---|---|
+| suspend 중 heartbeat | 논문 [p.261]: CPU 1%·CPU 0만으로도 heartbeat 스레드(3~5초 주기)가 살아 있어 스케줄러가 task를 죽었다고 보지 않음 (실험으로 확인했다고 서술) | K6: suspend(quota 1000, cpu 0) 약 2분 반 → "no recent heartbeats: 157576 ms exceeds timeout 120000 ms" (`runs/18/K6-r1/fig6a-km1.log`). 그동안 mem 10.5GB = limit, swap 260→300MB 증가 |
+| Spark timeout 기본값 | 우리 driver 로그의 `timeout 120000 ms` (Spark 2.0.1 문서 페이지는 404로 확인 못함) | 120초 |
+| cgroup CPU 제한 + JVM 정지 | LinkedIn Engineering 2016 ([링크](https://www.linkedin.com/blog/engineering/archive/application-pauses-when-running-jvm-inside-linux-control-groups)): CFS quota를 GC 다중 스레드가 빨리 소진 → 남은 주기 동안 앱 전체 정지. GC 로그상 0.12초 정지가 실제 약 3초 정지 | executor 힙 `-Xmx16384m`(limit보다 큼, 논문 [p.260] 설계), 1% CPU |
+| PR 메모리 증가 모양 | 논문 [p.260]: JVM lazy 할당 → 사용량이 작은 값에서 천천히 증가. Fig 2: 같은 PR이라도 executor마다 사용량 크게 다름 | 우리 PR 초반 약 8GB 정체 |
+| PR 캐시 시점 | Spark 2.0.1 `SparkPageRank.scala` ([원본](https://raw.githubusercontent.com/apache/spark/v2.0.1/examples/src/main/scala/org/apache/spark/examples/SparkPageRank.scala)): `links = ...distinct().groupByKey().cache()`, action은 마지막 `ranks.collect()` 하나 → links는 그 job 안에서 파티션별로 계산되며 캐시에 쌓임 | 1코어 → 파티션을 하나씩 처리 (**추측**: 그래서 PR 메모리가 천천히 늘어남) |
+
+- **추측**: 논문 환경에선 1% CPU로도 heartbeat가 유지됐지만, 우리는 swap 중인 16GB 힙 JVM이 1% CPU에 묶이며 GC 등 JVM 전체 정지가 120초를 넘긴 것으로 보임 (LinkedIn 사례와 같은 방향). GC 로그가 없어 직접 확인은 못함
