@@ -1,0 +1,563 @@
+Warning: Master yarn-client is deprecated since 2.0. Please use master "yarn" with specified deploy mode instead.
+26/12/03 13:26:27 INFO spark.SparkContext: Running Spark version 2.0.1
+26/12/03 13:26:27 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/03 13:26:27 WARN util.Utils: Your hostname, ubuntu resolves to a loopback address: 127.0.1.1; using 192.168.133.4 instead (on interface ens3)
+26/12/03 13:26:27 WARN util.Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/03 13:26:27 INFO spark.SecurityManager: Changing view acls to: inuos
+26/12/03 13:26:27 INFO spark.SecurityManager: Changing modify acls to: inuos
+26/12/03 13:26:27 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/03 13:26:27 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/03 13:26:27 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(inuos); groups with view permissions: Set(); users  with modify permissions: Set(inuos); groups with modify permissions: Set()
+26/12/03 13:26:28 INFO util.Utils: Successfully started service 'sparkDriver' on port 35176.
+26/12/03 13:26:28 INFO spark.SparkEnv: Registering MapOutputTracker
+26/12/03 13:26:28 INFO spark.SparkEnv: Registering BlockManagerMaster
+26/12/03 13:26:28 INFO storage.DiskBlockManager: Created local directory at /tmp/blockmgr-3cb01476-4082-4260-bc43-e42c10d6367b
+26/12/03 13:26:28 INFO memory.MemoryStore: MemoryStore started with capacity 366.3 MB
+26/12/03 13:26:28 INFO spark.SparkEnv: Registering OutputCommitCoordinator
+26/12/03 13:26:28 INFO util.log: Logging initialized @2012ms
+26/12/03 13:26:28 INFO server.Server: jetty-9.2.z-SNAPSHOT
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@fd0e5b6{/jobs,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@4eed46ee{/jobs/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@36b0fcd5{/jobs/job,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@4fad94a7{/jobs/job/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@475835b1{/stages,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@6326d182{/stages/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@5241cf67{/stages/stage,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@716a7124{/stages/stage/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@77192705{/stages/pool,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@226642a5{/stages/pool/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@7e809b79{/storage,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@5cc126dc{/storage/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@625e134e{/storage/rdd,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@72bd06ca{/storage/rdd/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@89c10b7{/environment,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@5dbe30be{/environment/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@4fe89c24{/executors,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@55795845{/executors/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@3d08f3f5{/executors/threadDump,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@119f1f2a{/executors/threadDump/json,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@1a1da881{/static,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@5b970f7{/,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@7fd4acee{/api,null,AVAILABLE}
+26/12/03 13:26:28 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@165b8a71{/stages/stage/kill,null,AVAILABLE}
+26/12/03 13:26:28 INFO server.ServerConnector: Started ServerConnector@51e4ccb3{HTTP/1.1}{0.0.0.0:4040}
+26/12/03 13:26:28 INFO server.Server: Started @2120ms
+26/12/03 13:26:28 INFO util.Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/03 13:26:28 INFO ui.SparkUI: Bound SparkUI to 0.0.0.0, and started at http://192.168.133.4:4040
+26/12/03 13:26:28 INFO spark.SparkContext: Added JAR file:/opt/HiBench-6.0/sparkbench/assembly/target/sparkbench-assembly-6.0-dist.jar at spark://192.168.133.4:35176/jars/sparkbench-assembly-6.0-dist.jar with timestamp 1796271988593
+26/12/03 13:26:29 INFO client.RMProxy: Connecting to ResourceManager at ubuntu/127.0.1.1:8032
+26/12/03 13:26:29 INFO yarn.Client: Requesting a new application from cluster with 1 NodeManagers
+26/12/03 13:26:29 INFO yarn.Client: Verifying our application has not requested more than the maximum memory capability of the cluster (28672 MB per container)
+26/12/03 13:26:29 INFO yarn.Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/12/03 13:26:29 INFO yarn.Client: Setting up container launch context for our AM
+26/12/03 13:26:29 INFO yarn.Client: Setting up the launch environment for our AM container
+26/12/03 13:26:29 INFO yarn.Client: Preparing resources for our AM container
+26/12/03 13:26:29 WARN yarn.Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/03 13:26:31 INFO yarn.Client: Uploading resource file:/tmp/spark-930b5f00-c424-4252-9138-562d94fd5f4e/__spark_libs__224034886222031865.zip -> hdfs://ubuntu:9000/user/inuos/.sparkStaging/application_1794543422643_0099/__spark_libs__224034886222031865.zip
+26/12/03 13:26:31 INFO yarn.Client: Uploading resource file:/tmp/spark-930b5f00-c424-4252-9138-562d94fd5f4e/__spark_conf__3014238698179480875.zip -> hdfs://ubuntu:9000/user/inuos/.sparkStaging/application_1794543422643_0099/__spark_conf__.zip
+26/12/03 13:26:31 INFO spark.SecurityManager: Changing view acls to: inuos
+26/12/03 13:26:31 INFO spark.SecurityManager: Changing modify acls to: inuos
+26/12/03 13:26:31 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/03 13:26:31 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/03 13:26:31 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(inuos); groups with view permissions: Set(); users  with modify permissions: Set(inuos); groups with modify permissions: Set()
+26/12/03 13:26:31 INFO yarn.Client: Submitting application application_1794543422643_0099 to ResourceManager
+26/12/03 13:26:31 INFO impl.YarnClientImpl: Submitted application application_1794543422643_0099
+26/12/03 13:26:31 INFO cluster.SchedulerExtensionServices: Starting Yarn extension services with app application_1794543422643_0099 and attemptId None
+26/12/03 13:26:32 INFO yarn.Client: Application report for application_1794543422643_0099 (state: ACCEPTED)
+26/12/03 13:26:32 INFO yarn.Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796271991923
+	 final status: UNDEFINED
+	 tracking URL: http://ubuntu:8088/proxy/application_1794543422643_0099/
+	 user: inuos
+26/12/03 13:26:33 INFO yarn.Client: Application report for application_1794543422643_0099 (state: ACCEPTED)
+26/12/03 13:26:34 INFO yarn.Client: Application report for application_1794543422643_0099 (state: ACCEPTED)
+26/12/03 13:26:35 INFO yarn.Client: Application report for application_1794543422643_0099 (state: ACCEPTED)
+26/12/03 13:26:36 INFO yarn.Client: Application report for application_1794543422643_0099 (state: ACCEPTED)
+26/12/03 13:26:37 INFO cluster.YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(null)
+26/12/03 13:26:37 INFO cluster.YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> ubuntu, PROXY_URI_BASES -> http://ubuntu:8088/proxy/application_1794543422643_0099), /proxy/application_1794543422643_0099
+26/12/03 13:26:37 INFO ui.JettyUtils: Adding filter: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/03 13:26:37 INFO yarn.Client: Application report for application_1794543422643_0099 (state: RUNNING)
+26/12/03 13:26:37 INFO yarn.Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 192.168.133.4
+	 ApplicationMaster RPC port: 0
+	 queue: default
+	 start time: 1796271991923
+	 final status: UNDEFINED
+	 tracking URL: http://ubuntu:8088/proxy/application_1794543422643_0099/
+	 user: inuos
+26/12/03 13:26:37 INFO cluster.YarnClientSchedulerBackend: Application application_1794543422643_0099 has started running.
+26/12/03 13:26:37 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42917.
+26/12/03 13:26:37 INFO netty.NettyBlockTransferService: Server created on 192.168.133.4:42917
+26/12/03 13:26:37 INFO storage.BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.133.4, 42917)
+26/12/03 13:26:37 INFO storage.BlockManagerMasterEndpoint: Registering block manager 192.168.133.4:42917 with 366.3 MB RAM, BlockManagerId(driver, 192.168.133.4, 42917)
+26/12/03 13:26:37 INFO storage.BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.133.4, 42917)
+26/12/03 13:26:38 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@7efb53af{/metrics/json,null,AVAILABLE}
+26/12/03 13:26:41 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(null) (192.168.133.4:42676) with ID 1
+26/12/03 13:26:41 INFO cluster.YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/12/03 13:26:41 INFO storage.BlockManagerMasterEndpoint: Registering block manager ubuntu:46283 with 8.4 GB RAM, BlockManagerId(1, ubuntu, 46283)
+26/12/03 13:26:41 INFO memory.MemoryStore: Block broadcast_0 stored as values in memory (estimated size 288.0 KB, free 366.0 MB)
+26/12/03 13:26:42 INFO memory.MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 23.3 KB, free 366.0 MB)
+26/12/03 13:26:42 INFO storage.BlockManagerInfo: Added broadcast_0_piece0 in memory on 192.168.133.4:42917 (size: 23.3 KB, free: 366.3 MB)
+26/12/03 13:26:42 INFO spark.SparkContext: Created broadcast 0 from textFile at SparkPageRank.scala:53
+26/12/03 13:26:42 INFO mapred.FileInputFormat: Total input paths to process : 8
+26/12/03 13:26:42 INFO Configuration.deprecation: mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+26/12/03 13:26:42 INFO Configuration.deprecation: mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+26/12/03 13:26:42 INFO Configuration.deprecation: mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+26/12/03 13:26:42 INFO Configuration.deprecation: mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+26/12/03 13:26:42 INFO Configuration.deprecation: mapred.job.id is deprecated. Instead, use mapreduce.job.id
+26/12/03 13:26:42 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/03 13:26:42 INFO spark.SparkContext: Starting job: saveAsHadoopFile at IOCommon.scala:63
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Registering RDD 3 (distinct at SparkPageRank.scala:58)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Registering RDD 5 (distinct at SparkPageRank.scala:58)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Registering RDD 12 (flatMap at SparkPageRank.scala:62)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Registering RDD 19 (flatMap at SparkPageRank.scala:62)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Registering RDD 26 (flatMap at SparkPageRank.scala:62)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Got job 0 (saveAsHadoopFile at IOCommon.scala:63) with 16 output partitions
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Final stage: ResultStage 5 (saveAsHadoopFile at IOCommon.scala:63)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Parents of final stage: List(ShuffleMapStage 4)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Missing parents: List(ShuffleMapStage 4)
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Submitting ShuffleMapStage 0 (MapPartitionsRDD[3] at distinct at SparkPageRank.scala:58), which has no missing parents
+26/12/03 13:26:42 INFO memory.MemoryStore: Block broadcast_1 stored as values in memory (estimated size 4.1 KB, free 366.0 MB)
+26/12/03 13:26:42 INFO memory.MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 2.4 KB, free 366.0 MB)
+26/12/03 13:26:42 INFO storage.BlockManagerInfo: Added broadcast_1_piece0 in memory on 192.168.133.4:42917 (size: 2.4 KB, free: 366.3 MB)
+26/12/03 13:26:42 INFO spark.SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1012
+26/12/03 13:26:42 INFO scheduler.DAGScheduler: Submitting 16 missing tasks from ShuffleMapStage 0 (MapPartitionsRDD[3] at distinct at SparkPageRank.scala:58)
+26/12/03 13:26:42 INFO cluster.YarnScheduler: Adding task set 0.0 with 16 tasks
+26/12/03 13:26:42 INFO scheduler.TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0, ubuntu, partition 0, NODE_LOCAL, 5512 bytes)
+26/12/03 13:26:42 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 0 on executor id: 1 hostname: ubuntu.
+26/12/03 13:26:43 INFO storage.BlockManagerInfo: Added broadcast_1_piece0 in memory on ubuntu:46283 (size: 2.4 KB, free: 8.4 GB)
+26/12/03 13:26:43 INFO storage.BlockManagerInfo: Added broadcast_0_piece0 in memory on ubuntu:46283 (size: 23.3 KB, free: 8.4 GB)
+26/12/03 13:28:09 INFO scheduler.TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1, ubuntu, partition 1, NODE_LOCAL, 5512 bytes)
+26/12/03 13:28:09 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 1 on executor id: 1 hostname: ubuntu.
+26/12/03 13:28:09 INFO scheduler.TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 86975 ms on ubuntu (1/16)
+26/12/03 13:28:25 INFO scheduler.TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2, ubuntu, partition 2, NODE_LOCAL, 5512 bytes)
+26/12/03 13:28:25 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 2 on executor id: 1 hostname: ubuntu.
+26/12/03 13:28:25 INFO scheduler.TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 15980 ms on ubuntu (2/16)
+26/12/03 13:29:32 INFO scheduler.TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3, ubuntu, partition 3, NODE_LOCAL, 5512 bytes)
+26/12/03 13:29:32 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 3 on executor id: 1 hostname: ubuntu.
+26/12/03 13:29:32 INFO scheduler.TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 66954 ms on ubuntu (3/16)
+26/12/03 13:29:43 INFO scheduler.TaskSetManager: Starting task 4.0 in stage 0.0 (TID 4, ubuntu, partition 4, NODE_LOCAL, 5512 bytes)
+26/12/03 13:29:43 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 4 on executor id: 1 hostname: ubuntu.
+26/12/03 13:29:43 INFO scheduler.TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 11384 ms on ubuntu (4/16)
+26/12/03 13:30:44 INFO scheduler.TaskSetManager: Starting task 5.0 in stage 0.0 (TID 5, ubuntu, partition 5, NODE_LOCAL, 5512 bytes)
+26/12/03 13:30:44 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 5 on executor id: 1 hostname: ubuntu.
+26/12/03 13:30:44 INFO scheduler.TaskSetManager: Finished task 4.0 in stage 0.0 (TID 4) in 60517 ms on ubuntu (5/16)
+26/12/03 13:30:56 INFO scheduler.TaskSetManager: Starting task 6.0 in stage 0.0 (TID 6, ubuntu, partition 6, NODE_LOCAL, 5512 bytes)
+26/12/03 13:30:56 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 6 on executor id: 1 hostname: ubuntu.
+26/12/03 13:30:56 INFO scheduler.TaskSetManager: Finished task 5.0 in stage 0.0 (TID 5) in 12108 ms on ubuntu (6/16)
+26/12/03 13:31:55 INFO scheduler.TaskSetManager: Starting task 7.0 in stage 0.0 (TID 7, ubuntu, partition 7, NODE_LOCAL, 5512 bytes)
+26/12/03 13:31:55 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 7 on executor id: 1 hostname: ubuntu.
+26/12/03 13:31:55 INFO scheduler.TaskSetManager: Finished task 6.0 in stage 0.0 (TID 6) in 59482 ms on ubuntu (7/16)
+26/12/03 13:32:23 INFO scheduler.TaskSetManager: Starting task 8.0 in stage 0.0 (TID 8, ubuntu, partition 8, NODE_LOCAL, 5512 bytes)
+26/12/03 13:32:23 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 8 on executor id: 1 hostname: ubuntu.
+26/12/03 13:32:23 INFO scheduler.TaskSetManager: Finished task 7.0 in stage 0.0 (TID 7) in 27519 ms on ubuntu (8/16)
+26/12/03 13:33:21 INFO scheduler.TaskSetManager: Starting task 9.0 in stage 0.0 (TID 9, ubuntu, partition 9, NODE_LOCAL, 5512 bytes)
+26/12/03 13:33:21 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 9 on executor id: 1 hostname: ubuntu.
+26/12/03 13:33:21 INFO scheduler.TaskSetManager: Finished task 8.0 in stage 0.0 (TID 8) in 58463 ms on ubuntu (9/16)
+26/12/03 13:33:35 INFO scheduler.TaskSetManager: Starting task 10.0 in stage 0.0 (TID 10, ubuntu, partition 10, NODE_LOCAL, 5512 bytes)
+26/12/03 13:33:35 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 10 on executor id: 1 hostname: ubuntu.
+26/12/03 13:33:35 INFO scheduler.TaskSetManager: Finished task 9.0 in stage 0.0 (TID 9) in 13319 ms on ubuntu (10/16)
+26/12/03 13:34:25 INFO scheduler.TaskSetManager: Starting task 11.0 in stage 0.0 (TID 11, ubuntu, partition 11, NODE_LOCAL, 5512 bytes)
+26/12/03 13:34:25 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 11 on executor id: 1 hostname: ubuntu.
+26/12/03 13:34:25 INFO scheduler.TaskSetManager: Finished task 10.0 in stage 0.0 (TID 10) in 50201 ms on ubuntu (11/16)
+26/12/03 13:34:41 INFO scheduler.TaskSetManager: Starting task 12.0 in stage 0.0 (TID 12, ubuntu, partition 12, NODE_LOCAL, 5512 bytes)
+26/12/03 13:34:41 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 12 on executor id: 1 hostname: ubuntu.
+26/12/03 13:34:41 INFO scheduler.TaskSetManager: Finished task 11.0 in stage 0.0 (TID 11) in 16196 ms on ubuntu (12/16)
+26/12/03 13:35:43 INFO scheduler.TaskSetManager: Starting task 13.0 in stage 0.0 (TID 13, ubuntu, partition 13, NODE_LOCAL, 5512 bytes)
+26/12/03 13:35:43 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 13 on executor id: 1 hostname: ubuntu.
+26/12/03 13:35:43 INFO scheduler.TaskSetManager: Finished task 12.0 in stage 0.0 (TID 12) in 61714 ms on ubuntu (13/16)
+26/12/03 13:35:58 INFO scheduler.TaskSetManager: Starting task 14.0 in stage 0.0 (TID 14, ubuntu, partition 14, NODE_LOCAL, 5512 bytes)
+26/12/03 13:35:58 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 14 on executor id: 1 hostname: ubuntu.
+26/12/03 13:35:58 INFO scheduler.TaskSetManager: Finished task 13.0 in stage 0.0 (TID 13) in 14954 ms on ubuntu (14/16)
+26/12/03 13:37:16 INFO scheduler.TaskSetManager: Starting task 15.0 in stage 0.0 (TID 15, ubuntu, partition 15, NODE_LOCAL, 5512 bytes)
+26/12/03 13:37:16 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 15 on executor id: 1 hostname: ubuntu.
+26/12/03 13:37:16 INFO scheduler.TaskSetManager: Finished task 14.0 in stage 0.0 (TID 14) in 78751 ms on ubuntu (15/16)
+26/12/03 13:37:29 INFO scheduler.TaskSetManager: Finished task 15.0 in stage 0.0 (TID 15) in 12591 ms on ubuntu (16/16)
+26/12/03 13:37:29 INFO scheduler.DAGScheduler: ShuffleMapStage 0 (distinct at SparkPageRank.scala:58) finished in 647.054 s
+26/12/03 13:37:29 INFO scheduler.DAGScheduler: looking for newly runnable stages
+26/12/03 13:37:29 INFO scheduler.DAGScheduler: running: Set()
+26/12/03 13:37:29 INFO scheduler.DAGScheduler: waiting: Set(ShuffleMapStage 1, ResultStage 5, ShuffleMapStage 2, ShuffleMapStage 3, ShuffleMapStage 4)
+26/12/03 13:37:29 INFO scheduler.DAGScheduler: failed: Set()
+26/12/03 13:37:29 INFO cluster.YarnScheduler: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/12/03 13:37:29 INFO scheduler.DAGScheduler: Submitting ShuffleMapStage 1 (MapPartitionsRDD[5] at distinct at SparkPageRank.scala:58), which has no missing parents
+26/12/03 13:37:29 INFO memory.MemoryStore: Block broadcast_2 stored as values in memory (estimated size 4.6 KB, free 366.0 MB)
+26/12/03 13:37:29 INFO memory.MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 2.5 KB, free 366.0 MB)
+26/12/03 13:37:29 INFO storage.BlockManagerInfo: Added broadcast_2_piece0 in memory on 192.168.133.4:42917 (size: 2.5 KB, free: 366.3 MB)
+26/12/03 13:37:29 INFO spark.SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1012
+26/12/03 13:37:29 INFO scheduler.DAGScheduler: Submitting 16 missing tasks from ShuffleMapStage 1 (MapPartitionsRDD[5] at distinct at SparkPageRank.scala:58)
+26/12/03 13:37:29 INFO cluster.YarnScheduler: Adding task set 1.0 with 16 tasks
+26/12/03 13:37:29 INFO scheduler.TaskSetManager: Starting task 0.0 in stage 1.0 (TID 16, ubuntu, partition 0, NODE_LOCAL, 5256 bytes)
+26/12/03 13:37:29 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 16 on executor id: 1 hostname: ubuntu.
+26/12/03 13:37:29 INFO storage.BlockManagerInfo: Added broadcast_2_piece0 in memory on ubuntu:46283 (size: 2.5 KB, free: 8.4 GB)
+26/12/03 13:37:29 INFO spark.MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 4 to 192.168.133.4:42676
+26/12/03 13:37:29 INFO spark.MapOutputTrackerMaster: Size of output statuses for shuffle 4 is 191 bytes
+26/12/03 13:37:42 INFO scheduler.TaskSetManager: Starting task 1.0 in stage 1.0 (TID 17, ubuntu, partition 1, NODE_LOCAL, 5256 bytes)
+26/12/03 13:37:42 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 17 on executor id: 1 hostname: ubuntu.
+26/12/03 13:37:42 INFO scheduler.TaskSetManager: Finished task 0.0 in stage 1.0 (TID 16) in 12988 ms on ubuntu (1/16)
+26/12/03 13:37:54 INFO scheduler.TaskSetManager: Starting task 2.0 in stage 1.0 (TID 18, ubuntu, partition 2, NODE_LOCAL, 5256 bytes)
+26/12/03 13:37:54 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 18 on executor id: 1 hostname: ubuntu.
+26/12/03 13:37:54 INFO scheduler.TaskSetManager: Finished task 1.0 in stage 1.0 (TID 17) in 12228 ms on ubuntu (2/16)
+26/12/03 13:38:06 INFO scheduler.TaskSetManager: Starting task 3.0 in stage 1.0 (TID 19, ubuntu, partition 3, NODE_LOCAL, 5256 bytes)
+26/12/03 13:38:06 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 19 on executor id: 1 hostname: ubuntu.
+26/12/03 13:38:06 INFO scheduler.TaskSetManager: Finished task 2.0 in stage 1.0 (TID 18) in 11959 ms on ubuntu (3/16)
+26/12/03 13:38:17 INFO scheduler.TaskSetManager: Starting task 4.0 in stage 1.0 (TID 20, ubuntu, partition 4, NODE_LOCAL, 5256 bytes)
+26/12/03 13:38:17 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 20 on executor id: 1 hostname: ubuntu.
+26/12/03 13:38:17 INFO scheduler.TaskSetManager: Finished task 3.0 in stage 1.0 (TID 19) in 10709 ms on ubuntu (4/16)
+26/12/03 13:38:29 INFO scheduler.TaskSetManager: Starting task 5.0 in stage 1.0 (TID 21, ubuntu, partition 5, NODE_LOCAL, 5256 bytes)
+26/12/03 13:38:29 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 21 on executor id: 1 hostname: ubuntu.
+26/12/03 13:38:29 INFO scheduler.TaskSetManager: Finished task 4.0 in stage 1.0 (TID 20) in 12453 ms on ubuntu (5/16)
+26/12/03 13:38:41 INFO scheduler.TaskSetManager: Starting task 6.0 in stage 1.0 (TID 22, ubuntu, partition 6, NODE_LOCAL, 5256 bytes)
+26/12/03 13:38:41 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 22 on executor id: 1 hostname: ubuntu.
+26/12/03 13:38:41 INFO scheduler.TaskSetManager: Finished task 5.0 in stage 1.0 (TID 21) in 11805 ms on ubuntu (6/16)
+26/12/03 13:38:52 INFO scheduler.TaskSetManager: Starting task 7.0 in stage 1.0 (TID 23, ubuntu, partition 7, NODE_LOCAL, 5256 bytes)
+26/12/03 13:38:52 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 23 on executor id: 1 hostname: ubuntu.
+26/12/03 13:38:52 INFO scheduler.TaskSetManager: Finished task 6.0 in stage 1.0 (TID 22) in 11266 ms on ubuntu (7/16)
+26/12/03 13:39:08 INFO scheduler.TaskSetManager: Starting task 8.0 in stage 1.0 (TID 24, ubuntu, partition 8, NODE_LOCAL, 5256 bytes)
+26/12/03 13:39:08 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 24 on executor id: 1 hostname: ubuntu.
+26/12/03 13:39:08 INFO scheduler.TaskSetManager: Finished task 7.0 in stage 1.0 (TID 23) in 15700 ms on ubuntu (8/16)
+26/12/03 13:39:21 INFO scheduler.TaskSetManager: Starting task 9.0 in stage 1.0 (TID 25, ubuntu, partition 9, NODE_LOCAL, 5256 bytes)
+26/12/03 13:39:21 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 25 on executor id: 1 hostname: ubuntu.
+26/12/03 13:39:21 INFO scheduler.TaskSetManager: Finished task 8.0 in stage 1.0 (TID 24) in 13161 ms on ubuntu (9/16)
+26/12/03 13:39:33 INFO scheduler.TaskSetManager: Starting task 10.0 in stage 1.0 (TID 26, ubuntu, partition 10, NODE_LOCAL, 5256 bytes)
+26/12/03 13:39:33 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 26 on executor id: 1 hostname: ubuntu.
+26/12/03 13:39:33 INFO scheduler.TaskSetManager: Finished task 9.0 in stage 1.0 (TID 25) in 11676 ms on ubuntu (10/16)
+26/12/03 13:39:43 INFO scheduler.TaskSetManager: Starting task 11.0 in stage 1.0 (TID 27, ubuntu, partition 11, NODE_LOCAL, 5256 bytes)
+26/12/03 13:39:43 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 27 on executor id: 1 hostname: ubuntu.
+26/12/03 13:39:43 INFO scheduler.TaskSetManager: Finished task 10.0 in stage 1.0 (TID 26) in 10080 ms on ubuntu (11/16)
+26/12/03 13:39:54 INFO scheduler.TaskSetManager: Starting task 12.0 in stage 1.0 (TID 28, ubuntu, partition 12, NODE_LOCAL, 5256 bytes)
+26/12/03 13:39:54 INFO scheduler.TaskSetManager: Finished task 11.0 in stage 1.0 (TID 27) in 10525 ms on ubuntu (12/16)
+26/12/03 13:39:54 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 28 on executor id: 1 hostname: ubuntu.
+26/12/03 13:40:05 INFO scheduler.TaskSetManager: Starting task 13.0 in stage 1.0 (TID 29, ubuntu, partition 13, NODE_LOCAL, 5256 bytes)
+26/12/03 13:40:05 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 29 on executor id: 1 hostname: ubuntu.
+26/12/03 13:40:05 INFO scheduler.TaskSetManager: Finished task 12.0 in stage 1.0 (TID 28) in 11755 ms on ubuntu (13/16)
+26/12/03 13:40:17 INFO scheduler.TaskSetManager: Starting task 14.0 in stage 1.0 (TID 30, ubuntu, partition 14, NODE_LOCAL, 5256 bytes)
+26/12/03 13:40:17 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 30 on executor id: 1 hostname: ubuntu.
+26/12/03 13:40:17 INFO scheduler.TaskSetManager: Finished task 13.0 in stage 1.0 (TID 29) in 11299 ms on ubuntu (14/16)
+26/12/03 13:40:27 INFO scheduler.TaskSetManager: Starting task 15.0 in stage 1.0 (TID 31, ubuntu, partition 15, NODE_LOCAL, 5256 bytes)
+26/12/03 13:40:27 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 31 on executor id: 1 hostname: ubuntu.
+26/12/03 13:40:27 INFO scheduler.TaskSetManager: Finished task 14.0 in stage 1.0 (TID 30) in 10504 ms on ubuntu (15/16)
+26/12/03 13:40:40 INFO scheduler.TaskSetManager: Finished task 15.0 in stage 1.0 (TID 31) in 12562 ms on ubuntu (16/16)
+26/12/03 13:40:40 INFO cluster.YarnScheduler: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/12/03 13:40:40 INFO scheduler.DAGScheduler: ShuffleMapStage 1 (distinct at SparkPageRank.scala:58) finished in 190.630 s
+26/12/03 13:40:40 INFO scheduler.DAGScheduler: looking for newly runnable stages
+26/12/03 13:40:40 INFO scheduler.DAGScheduler: running: Set()
+26/12/03 13:40:40 INFO scheduler.DAGScheduler: waiting: Set(ResultStage 5, ShuffleMapStage 2, ShuffleMapStage 3, ShuffleMapStage 4)
+26/12/03 13:40:40 INFO scheduler.DAGScheduler: failed: Set()
+26/12/03 13:40:40 INFO scheduler.DAGScheduler: Submitting ShuffleMapStage 2 (MapPartitionsRDD[12] at flatMap at SparkPageRank.scala:62), which has no missing parents
+26/12/03 13:40:40 INFO memory.MemoryStore: Block broadcast_3 stored as values in memory (estimated size 6.5 KB, free 366.0 MB)
+26/12/03 13:40:40 INFO memory.MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 3.2 KB, free 366.0 MB)
+26/12/03 13:40:40 INFO storage.BlockManagerInfo: Added broadcast_3_piece0 in memory on 192.168.133.4:42917 (size: 3.2 KB, free: 366.3 MB)
+26/12/03 13:40:40 INFO spark.SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1012
+26/12/03 13:40:40 INFO scheduler.DAGScheduler: Submitting 16 missing tasks from ShuffleMapStage 2 (MapPartitionsRDD[12] at flatMap at SparkPageRank.scala:62)
+26/12/03 13:40:40 INFO cluster.YarnScheduler: Adding task set 2.0 with 16 tasks
+26/12/03 13:40:40 INFO scheduler.TaskSetManager: Starting task 0.0 in stage 2.0 (TID 32, ubuntu, partition 0, NODE_LOCAL, 5486 bytes)
+26/12/03 13:40:40 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 32 on executor id: 1 hostname: ubuntu.
+26/12/03 13:40:40 INFO storage.BlockManagerInfo: Added broadcast_3_piece0 in memory on ubuntu:46283 (size: 3.2 KB, free: 8.4 GB)
+26/12/03 13:40:40 INFO spark.MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 3 to 192.168.133.4:42676
+26/12/03 13:40:40 INFO spark.MapOutputTrackerMaster: Size of output statuses for shuffle 3 is 150 bytes
+26/12/03 13:40:45 INFO storage.BlockManagerInfo: Added rdd_6_0 in memory on ubuntu:46283 (size: 355.6 MB, free: 8.0 GB)
+26/12/03 13:40:58 INFO scheduler.TaskSetManager: Starting task 1.0 in stage 2.0 (TID 33, ubuntu, partition 1, NODE_LOCAL, 5486 bytes)
+26/12/03 13:40:58 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 33 on executor id: 1 hostname: ubuntu.
+26/12/03 13:40:58 INFO scheduler.TaskSetManager: Finished task 0.0 in stage 2.0 (TID 32) in 18700 ms on ubuntu (1/16)
+26/12/03 13:41:04 INFO storage.BlockManagerInfo: Added rdd_6_1 in memory on ubuntu:46283 (size: 356.4 MB, free: 7.7 GB)
+26/12/03 13:41:20 INFO scheduler.TaskSetManager: Starting task 2.0 in stage 2.0 (TID 34, ubuntu, partition 2, NODE_LOCAL, 5486 bytes)
+26/12/03 13:41:20 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 34 on executor id: 1 hostname: ubuntu.
+26/12/03 13:41:20 INFO scheduler.TaskSetManager: Finished task 1.0 in stage 2.0 (TID 33) in 21082 ms on ubuntu (2/16)
+26/12/03 13:41:26 INFO storage.BlockManagerInfo: Added rdd_6_2 in memory on ubuntu:46283 (size: 360.8 MB, free: 7.3 GB)
+26/12/03 13:41:39 INFO scheduler.TaskSetManager: Starting task 3.0 in stage 2.0 (TID 35, ubuntu, partition 3, NODE_LOCAL, 5486 bytes)
+26/12/03 13:41:39 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 35 on executor id: 1 hostname: ubuntu.
+26/12/03 13:41:39 INFO scheduler.TaskSetManager: Finished task 2.0 in stage 2.0 (TID 34) in 19477 ms on ubuntu (3/16)
+26/12/03 13:41:44 INFO storage.BlockManagerInfo: Added rdd_6_3 in memory on ubuntu:46283 (size: 353.6 MB, free: 7.0 GB)
+26/12/03 13:41:57 INFO scheduler.TaskSetManager: Starting task 4.0 in stage 2.0 (TID 36, ubuntu, partition 4, NODE_LOCAL, 5486 bytes)
+26/12/03 13:41:57 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 36 on executor id: 1 hostname: ubuntu.
+26/12/03 13:41:57 INFO scheduler.TaskSetManager: Finished task 3.0 in stage 2.0 (TID 35) in 17816 ms on ubuntu (4/16)
+26/12/03 13:42:03 INFO storage.BlockManagerInfo: Added rdd_6_4 in memory on ubuntu:46283 (size: 355.0 MB, free: 6.6 GB)
+26/12/03 13:42:15 INFO scheduler.TaskSetManager: Starting task 5.0 in stage 2.0 (TID 37, ubuntu, partition 5, NODE_LOCAL, 5486 bytes)
+26/12/03 13:42:15 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 37 on executor id: 1 hostname: ubuntu.
+26/12/03 13:42:15 INFO scheduler.TaskSetManager: Finished task 4.0 in stage 2.0 (TID 36) in 18139 ms on ubuntu (5/16)
+26/12/03 13:42:21 INFO storage.BlockManagerInfo: Added rdd_6_5 in memory on ubuntu:46283 (size: 350.9 MB, free: 6.3 GB)
+26/12/03 13:42:35 INFO scheduler.TaskSetManager: Starting task 6.0 in stage 2.0 (TID 38, ubuntu, partition 6, NODE_LOCAL, 5486 bytes)
+26/12/03 13:42:35 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 38 on executor id: 1 hostname: ubuntu.
+26/12/03 13:42:35 INFO scheduler.TaskSetManager: Finished task 5.0 in stage 2.0 (TID 37) in 19687 ms on ubuntu (6/16)
+26/12/03 13:42:41 INFO storage.BlockManagerInfo: Added rdd_6_6 in memory on ubuntu:46283 (size: 346.9 MB, free: 5.9 GB)
+26/12/03 13:42:52 INFO scheduler.TaskSetManager: Starting task 7.0 in stage 2.0 (TID 39, ubuntu, partition 7, NODE_LOCAL, 5486 bytes)
+26/12/03 13:42:52 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 39 on executor id: 1 hostname: ubuntu.
+26/12/03 13:42:52 INFO scheduler.TaskSetManager: Finished task 6.0 in stage 2.0 (TID 38) in 16956 ms on ubuntu (7/16)
+26/12/03 13:42:57 INFO storage.BlockManagerInfo: Added rdd_6_7 in memory on ubuntu:46283 (size: 347.7 MB, free: 5.6 GB)
+26/12/03 13:43:09 INFO scheduler.TaskSetManager: Starting task 8.0 in stage 2.0 (TID 40, ubuntu, partition 8, NODE_LOCAL, 5486 bytes)
+26/12/03 13:43:09 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 40 on executor id: 1 hostname: ubuntu.
+26/12/03 13:43:09 INFO scheduler.TaskSetManager: Finished task 7.0 in stage 2.0 (TID 39) in 16927 ms on ubuntu (8/16)
+26/12/03 13:43:16 INFO storage.BlockManagerInfo: Added rdd_6_8 in memory on ubuntu:46283 (size: 335.5 MB, free: 5.3 GB)
+26/12/03 13:43:35 INFO scheduler.TaskSetManager: Starting task 9.0 in stage 2.0 (TID 41, ubuntu, partition 9, NODE_LOCAL, 5486 bytes)
+26/12/03 13:43:35 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 41 on executor id: 1 hostname: ubuntu.
+26/12/03 13:43:35 INFO scheduler.TaskSetManager: Finished task 8.0 in stage 2.0 (TID 40) in 26188 ms on ubuntu (9/16)
+26/12/03 13:43:40 INFO storage.BlockManagerInfo: Added rdd_6_9 in memory on ubuntu:46283 (size: 344.1 MB, free: 4.9 GB)
+26/12/03 13:43:51 INFO scheduler.TaskSetManager: Starting task 10.0 in stage 2.0 (TID 42, ubuntu, partition 10, NODE_LOCAL, 5486 bytes)
+26/12/03 13:43:51 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 42 on executor id: 1 hostname: ubuntu.
+26/12/03 13:43:51 INFO scheduler.TaskSetManager: Finished task 9.0 in stage 2.0 (TID 41) in 16331 ms on ubuntu (10/16)
+26/12/03 13:43:56 INFO storage.BlockManagerInfo: Added rdd_6_10 in memory on ubuntu:46283 (size: 346.0 MB, free: 4.6 GB)
+26/12/03 13:44:07 INFO scheduler.TaskSetManager: Starting task 11.0 in stage 2.0 (TID 43, ubuntu, partition 11, NODE_LOCAL, 5486 bytes)
+26/12/03 13:44:07 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 43 on executor id: 1 hostname: ubuntu.
+26/12/03 13:44:07 INFO scheduler.TaskSetManager: Finished task 10.0 in stage 2.0 (TID 42) in 16244 ms on ubuntu (11/16)
+26/12/03 13:44:13 INFO storage.BlockManagerInfo: Added rdd_6_11 in memory on ubuntu:46283 (size: 341.7 MB, free: 4.3 GB)
+26/12/03 13:44:24 INFO scheduler.TaskSetManager: Starting task 12.0 in stage 2.0 (TID 44, ubuntu, partition 12, NODE_LOCAL, 5486 bytes)
+26/12/03 13:44:24 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 44 on executor id: 1 hostname: ubuntu.
+26/12/03 13:44:24 INFO scheduler.TaskSetManager: Finished task 11.0 in stage 2.0 (TID 43) in 16945 ms on ubuntu (12/16)
+26/12/03 13:44:30 INFO storage.BlockManagerInfo: Added rdd_6_12 in memory on ubuntu:46283 (size: 350.8 MB, free: 3.9 GB)
+26/12/03 13:44:41 INFO scheduler.TaskSetManager: Starting task 13.0 in stage 2.0 (TID 45, ubuntu, partition 13, NODE_LOCAL, 5486 bytes)
+26/12/03 13:44:41 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 45 on executor id: 1 hostname: ubuntu.
+26/12/03 13:44:41 INFO scheduler.TaskSetManager: Finished task 12.0 in stage 2.0 (TID 44) in 16739 ms on ubuntu (13/16)
+26/12/03 13:44:46 INFO storage.BlockManagerInfo: Added rdd_6_13 in memory on ubuntu:46283 (size: 346.7 MB, free: 3.6 GB)
+26/12/03 13:45:00 INFO scheduler.TaskSetManager: Starting task 14.0 in stage 2.0 (TID 46, ubuntu, partition 14, NODE_LOCAL, 5486 bytes)
+26/12/03 13:45:00 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 46 on executor id: 1 hostname: ubuntu.
+26/12/03 13:45:00 INFO scheduler.TaskSetManager: Finished task 13.0 in stage 2.0 (TID 45) in 19484 ms on ubuntu (14/16)
+26/12/03 13:45:07 INFO storage.BlockManagerInfo: Added rdd_6_14 in memory on ubuntu:46283 (size: 357.4 MB, free: 3.2 GB)
+26/12/03 13:45:21 INFO scheduler.TaskSetManager: Starting task 15.0 in stage 2.0 (TID 47, ubuntu, partition 15, NODE_LOCAL, 5486 bytes)
+26/12/03 13:45:21 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 47 on executor id: 1 hostname: ubuntu.
+26/12/03 13:45:21 INFO scheduler.TaskSetManager: Finished task 14.0 in stage 2.0 (TID 46) in 20806 ms on ubuntu (15/16)
+26/12/03 13:45:46 INFO storage.BlockManagerInfo: Added rdd_6_15 in memory on ubuntu:46283 (size: 356.1 MB, free: 2.9 GB)
+26/12/03 13:46:00 INFO scheduler.TaskSetManager: Finished task 15.0 in stage 2.0 (TID 47) in 39045 ms on ubuntu (16/16)
+26/12/03 13:46:00 INFO cluster.YarnScheduler: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/12/03 13:46:00 INFO scheduler.DAGScheduler: ShuffleMapStage 2 (flatMap at SparkPageRank.scala:62) finished in 320.538 s
+26/12/03 13:46:00 INFO scheduler.DAGScheduler: looking for newly runnable stages
+26/12/03 13:46:00 INFO scheduler.DAGScheduler: running: Set()
+26/12/03 13:46:00 INFO scheduler.DAGScheduler: waiting: Set(ResultStage 5, ShuffleMapStage 3, ShuffleMapStage 4)
+26/12/03 13:46:00 INFO scheduler.DAGScheduler: failed: Set()
+26/12/03 13:46:00 INFO scheduler.DAGScheduler: Submitting ShuffleMapStage 3 (MapPartitionsRDD[19] at flatMap at SparkPageRank.scala:62), which has no missing parents
+26/12/03 13:46:00 INFO memory.MemoryStore: Block broadcast_4 stored as values in memory (estimated size 6.8 KB, free 366.0 MB)
+26/12/03 13:46:00 INFO memory.MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 3.4 KB, free 366.0 MB)
+26/12/03 13:46:00 INFO storage.BlockManagerInfo: Added broadcast_4_piece0 in memory on 192.168.133.4:42917 (size: 3.4 KB, free: 366.3 MB)
+26/12/03 13:46:00 INFO spark.SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1012
+26/12/03 13:46:00 INFO scheduler.DAGScheduler: Submitting 16 missing tasks from ShuffleMapStage 3 (MapPartitionsRDD[19] at flatMap at SparkPageRank.scala:62)
+26/12/03 13:46:00 INFO cluster.YarnScheduler: Adding task set 3.0 with 16 tasks
+26/12/03 13:46:00 INFO scheduler.TaskSetManager: Starting task 0.0 in stage 3.0 (TID 48, ubuntu, partition 0, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:46:00 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 48 on executor id: 1 hostname: ubuntu.
+26/12/03 13:46:00 INFO storage.BlockManagerInfo: Added broadcast_4_piece0 in memory on ubuntu:46283 (size: 3.4 KB, free: 2.9 GB)
+26/12/03 13:46:00 INFO spark.MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 2 to 192.168.133.4:42676
+26/12/03 13:46:00 INFO spark.MapOutputTrackerMaster: Size of output statuses for shuffle 2 is 150 bytes
+26/12/03 13:46:18 INFO scheduler.TaskSetManager: Starting task 1.0 in stage 3.0 (TID 49, ubuntu, partition 1, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:46:18 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 49 on executor id: 1 hostname: ubuntu.
+26/12/03 13:46:18 INFO scheduler.TaskSetManager: Finished task 0.0 in stage 3.0 (TID 48) in 17141 ms on ubuntu (1/16)
+26/12/03 13:46:31 INFO scheduler.TaskSetManager: Starting task 2.0 in stage 3.0 (TID 50, ubuntu, partition 2, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:46:31 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 50 on executor id: 1 hostname: ubuntu.
+26/12/03 13:46:31 INFO scheduler.TaskSetManager: Finished task 1.0 in stage 3.0 (TID 49) in 13820 ms on ubuntu (2/16)
+26/12/03 13:46:43 INFO scheduler.TaskSetManager: Starting task 3.0 in stage 3.0 (TID 51, ubuntu, partition 3, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:46:43 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 51 on executor id: 1 hostname: ubuntu.
+26/12/03 13:46:43 INFO scheduler.TaskSetManager: Finished task 2.0 in stage 3.0 (TID 50) in 11846 ms on ubuntu (3/16)
+26/12/03 13:46:56 INFO scheduler.TaskSetManager: Starting task 4.0 in stage 3.0 (TID 52, ubuntu, partition 4, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:46:56 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 52 on executor id: 1 hostname: ubuntu.
+26/12/03 13:46:56 INFO scheduler.TaskSetManager: Finished task 3.0 in stage 3.0 (TID 51) in 12602 ms on ubuntu (4/16)
+26/12/03 13:47:09 INFO scheduler.TaskSetManager: Starting task 5.0 in stage 3.0 (TID 53, ubuntu, partition 5, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:47:09 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 53 on executor id: 1 hostname: ubuntu.
+26/12/03 13:47:09 INFO scheduler.TaskSetManager: Finished task 4.0 in stage 3.0 (TID 52) in 13564 ms on ubuntu (5/16)
+26/12/03 13:47:21 INFO scheduler.TaskSetManager: Starting task 6.0 in stage 3.0 (TID 54, ubuntu, partition 6, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:47:21 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 54 on executor id: 1 hostname: ubuntu.
+26/12/03 13:47:21 INFO scheduler.TaskSetManager: Finished task 5.0 in stage 3.0 (TID 53) in 11428 ms on ubuntu (6/16)
+26/12/03 13:47:34 INFO scheduler.TaskSetManager: Starting task 7.0 in stage 3.0 (TID 55, ubuntu, partition 7, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:47:34 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 55 on executor id: 1 hostname: ubuntu.
+26/12/03 13:47:34 INFO scheduler.TaskSetManager: Finished task 6.0 in stage 3.0 (TID 54) in 13318 ms on ubuntu (7/16)
+26/12/03 13:47:48 INFO scheduler.TaskSetManager: Starting task 8.0 in stage 3.0 (TID 56, ubuntu, partition 8, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:47:48 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 56 on executor id: 1 hostname: ubuntu.
+26/12/03 13:47:48 INFO scheduler.TaskSetManager: Finished task 7.0 in stage 3.0 (TID 55) in 13481 ms on ubuntu (8/16)
+26/12/03 13:48:00 INFO scheduler.TaskSetManager: Starting task 9.0 in stage 3.0 (TID 57, ubuntu, partition 9, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:48:00 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 57 on executor id: 1 hostname: ubuntu.
+26/12/03 13:48:00 INFO scheduler.TaskSetManager: Finished task 8.0 in stage 3.0 (TID 56) in 12379 ms on ubuntu (9/16)
+26/12/03 13:48:11 INFO scheduler.TaskSetManager: Starting task 10.0 in stage 3.0 (TID 58, ubuntu, partition 10, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:48:11 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 58 on executor id: 1 hostname: ubuntu.
+26/12/03 13:48:11 INFO scheduler.TaskSetManager: Finished task 9.0 in stage 3.0 (TID 57) in 10714 ms on ubuntu (10/16)
+26/12/03 13:48:23 INFO scheduler.TaskSetManager: Starting task 11.0 in stage 3.0 (TID 59, ubuntu, partition 11, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:48:23 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 59 on executor id: 1 hostname: ubuntu.
+26/12/03 13:48:23 INFO scheduler.TaskSetManager: Finished task 10.0 in stage 3.0 (TID 58) in 11979 ms on ubuntu (11/16)
+26/12/03 13:48:35 INFO scheduler.TaskSetManager: Starting task 12.0 in stage 3.0 (TID 60, ubuntu, partition 12, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:48:35 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 60 on executor id: 1 hostname: ubuntu.
+26/12/03 13:48:35 INFO scheduler.TaskSetManager: Finished task 11.0 in stage 3.0 (TID 59) in 12181 ms on ubuntu (12/16)
+26/12/03 13:48:46 INFO scheduler.TaskSetManager: Starting task 13.0 in stage 3.0 (TID 61, ubuntu, partition 13, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:48:46 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 61 on executor id: 1 hostname: ubuntu.
+26/12/03 13:48:46 INFO scheduler.TaskSetManager: Finished task 12.0 in stage 3.0 (TID 60) in 11579 ms on ubuntu (13/16)
+26/12/03 13:48:59 INFO scheduler.TaskSetManager: Starting task 14.0 in stage 3.0 (TID 62, ubuntu, partition 14, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:48:59 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 62 on executor id: 1 hostname: ubuntu.
+26/12/03 13:48:59 INFO scheduler.TaskSetManager: Finished task 13.0 in stage 3.0 (TID 61) in 12401 ms on ubuntu (14/16)
+26/12/03 13:49:11 INFO scheduler.TaskSetManager: Starting task 15.0 in stage 3.0 (TID 63, ubuntu, partition 15, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:49:11 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 63 on executor id: 1 hostname: ubuntu.
+26/12/03 13:49:11 INFO scheduler.TaskSetManager: Finished task 14.0 in stage 3.0 (TID 62) in 12539 ms on ubuntu (15/16)
+26/12/03 13:49:25 INFO scheduler.TaskSetManager: Finished task 15.0 in stage 3.0 (TID 63) in 13362 ms on ubuntu (16/16)
+26/12/03 13:49:25 INFO cluster.YarnScheduler: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+26/12/03 13:49:25 INFO scheduler.DAGScheduler: ShuffleMapStage 3 (flatMap at SparkPageRank.scala:62) finished in 204.308 s
+26/12/03 13:49:25 INFO scheduler.DAGScheduler: looking for newly runnable stages
+26/12/03 13:49:25 INFO scheduler.DAGScheduler: running: Set()
+26/12/03 13:49:25 INFO scheduler.DAGScheduler: waiting: Set(ResultStage 5, ShuffleMapStage 4)
+26/12/03 13:49:25 INFO scheduler.DAGScheduler: failed: Set()
+26/12/03 13:49:25 INFO scheduler.DAGScheduler: Submitting ShuffleMapStage 4 (MapPartitionsRDD[26] at flatMap at SparkPageRank.scala:62), which has no missing parents
+26/12/03 13:49:25 INFO memory.MemoryStore: Block broadcast_5 stored as values in memory (estimated size 6.8 KB, free 366.0 MB)
+26/12/03 13:49:25 INFO memory.MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 3.4 KB, free 366.0 MB)
+26/12/03 13:49:25 INFO storage.BlockManagerInfo: Added broadcast_5_piece0 in memory on 192.168.133.4:42917 (size: 3.4 KB, free: 366.3 MB)
+26/12/03 13:49:25 INFO spark.SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1012
+26/12/03 13:49:25 INFO scheduler.DAGScheduler: Submitting 16 missing tasks from ShuffleMapStage 4 (MapPartitionsRDD[26] at flatMap at SparkPageRank.scala:62)
+26/12/03 13:49:25 INFO cluster.YarnScheduler: Adding task set 4.0 with 16 tasks
+26/12/03 13:49:25 INFO scheduler.TaskSetManager: Starting task 0.0 in stage 4.0 (TID 64, ubuntu, partition 0, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:49:25 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 64 on executor id: 1 hostname: ubuntu.
+26/12/03 13:49:25 INFO storage.BlockManagerInfo: Added broadcast_5_piece0 in memory on ubuntu:46283 (size: 3.4 KB, free: 2.9 GB)
+26/12/03 13:49:25 INFO spark.MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 1 to 192.168.133.4:42676
+26/12/03 13:49:25 INFO spark.MapOutputTrackerMaster: Size of output statuses for shuffle 1 is 150 bytes
+26/12/03 13:49:39 INFO scheduler.TaskSetManager: Starting task 1.0 in stage 4.0 (TID 65, ubuntu, partition 1, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:49:39 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 65 on executor id: 1 hostname: ubuntu.
+26/12/03 13:49:39 INFO scheduler.TaskSetManager: Finished task 0.0 in stage 4.0 (TID 64) in 13878 ms on ubuntu (1/16)
+26/12/03 13:49:51 INFO scheduler.TaskSetManager: Starting task 2.0 in stage 4.0 (TID 66, ubuntu, partition 2, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:49:51 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 66 on executor id: 1 hostname: ubuntu.
+26/12/03 13:49:51 INFO scheduler.TaskSetManager: Finished task 1.0 in stage 4.0 (TID 65) in 12131 ms on ubuntu (2/16)
+26/12/03 13:50:06 INFO scheduler.TaskSetManager: Starting task 3.0 in stage 4.0 (TID 67, ubuntu, partition 3, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:50:06 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 67 on executor id: 1 hostname: ubuntu.
+26/12/03 13:50:06 INFO scheduler.TaskSetManager: Finished task 2.0 in stage 4.0 (TID 66) in 15720 ms on ubuntu (3/16)
+26/12/03 13:50:20 INFO scheduler.TaskSetManager: Starting task 4.0 in stage 4.0 (TID 68, ubuntu, partition 4, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:50:20 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 68 on executor id: 1 hostname: ubuntu.
+26/12/03 13:50:20 INFO scheduler.TaskSetManager: Finished task 3.0 in stage 4.0 (TID 67) in 13218 ms on ubuntu (4/16)
+26/12/03 13:50:33 INFO scheduler.TaskSetManager: Starting task 5.0 in stage 4.0 (TID 69, ubuntu, partition 5, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:50:33 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 69 on executor id: 1 hostname: ubuntu.
+26/12/03 13:50:33 INFO scheduler.TaskSetManager: Finished task 4.0 in stage 4.0 (TID 68) in 13282 ms on ubuntu (5/16)
+26/12/03 13:50:45 INFO scheduler.TaskSetManager: Starting task 6.0 in stage 4.0 (TID 70, ubuntu, partition 6, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:50:45 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 70 on executor id: 1 hostname: ubuntu.
+26/12/03 13:50:45 INFO scheduler.TaskSetManager: Finished task 5.0 in stage 4.0 (TID 69) in 12551 ms on ubuntu (6/16)
+26/12/03 13:50:57 INFO scheduler.TaskSetManager: Starting task 7.0 in stage 4.0 (TID 71, ubuntu, partition 7, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:50:57 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 71 on executor id: 1 hostname: ubuntu.
+26/12/03 13:50:57 INFO scheduler.TaskSetManager: Finished task 6.0 in stage 4.0 (TID 70) in 11772 ms on ubuntu (7/16)
+26/12/03 13:51:09 INFO scheduler.TaskSetManager: Starting task 8.0 in stage 4.0 (TID 72, ubuntu, partition 8, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:51:09 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 72 on executor id: 1 hostname: ubuntu.
+26/12/03 13:51:09 INFO scheduler.TaskSetManager: Finished task 7.0 in stage 4.0 (TID 71) in 11463 ms on ubuntu (8/16)
+26/12/03 13:51:21 INFO scheduler.TaskSetManager: Starting task 9.0 in stage 4.0 (TID 73, ubuntu, partition 9, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:51:21 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 73 on executor id: 1 hostname: ubuntu.
+26/12/03 13:51:21 INFO scheduler.TaskSetManager: Finished task 8.0 in stage 4.0 (TID 72) in 12155 ms on ubuntu (9/16)
+26/12/03 13:51:34 INFO scheduler.TaskSetManager: Starting task 10.0 in stage 4.0 (TID 74, ubuntu, partition 10, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:51:34 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 74 on executor id: 1 hostname: ubuntu.
+26/12/03 13:51:34 INFO scheduler.TaskSetManager: Finished task 9.0 in stage 4.0 (TID 73) in 13209 ms on ubuntu (10/16)
+26/12/03 13:51:46 INFO scheduler.TaskSetManager: Starting task 11.0 in stage 4.0 (TID 75, ubuntu, partition 11, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:51:46 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 75 on executor id: 1 hostname: ubuntu.
+26/12/03 13:51:46 INFO scheduler.TaskSetManager: Finished task 10.0 in stage 4.0 (TID 74) in 12412 ms on ubuntu (11/16)
+26/12/03 13:51:58 INFO scheduler.TaskSetManager: Starting task 12.0 in stage 4.0 (TID 76, ubuntu, partition 12, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:51:58 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 76 on executor id: 1 hostname: ubuntu.
+26/12/03 13:51:58 INFO scheduler.TaskSetManager: Finished task 11.0 in stage 4.0 (TID 75) in 11773 ms on ubuntu (12/16)
+26/12/03 13:52:10 INFO scheduler.TaskSetManager: Starting task 13.0 in stage 4.0 (TID 77, ubuntu, partition 13, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:52:10 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 77 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:10 INFO scheduler.TaskSetManager: Finished task 12.0 in stage 4.0 (TID 76) in 11364 ms on ubuntu (13/16)
+26/12/03 13:52:21 INFO scheduler.TaskSetManager: Starting task 14.0 in stage 4.0 (TID 78, ubuntu, partition 14, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:52:21 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 78 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:21 INFO scheduler.TaskSetManager: Finished task 13.0 in stage 4.0 (TID 77) in 11174 ms on ubuntu (14/16)
+26/12/03 13:52:32 INFO scheduler.TaskSetManager: Starting task 15.0 in stage 4.0 (TID 79, ubuntu, partition 15, PROCESS_LOCAL, 5495 bytes)
+26/12/03 13:52:32 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 79 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:32 INFO scheduler.TaskSetManager: Finished task 14.0 in stage 4.0 (TID 78) in 11324 ms on ubuntu (15/16)
+26/12/03 13:52:43 INFO scheduler.TaskSetManager: Finished task 15.0 in stage 4.0 (TID 79) in 10953 ms on ubuntu (16/16)
+26/12/03 13:52:43 INFO cluster.YarnScheduler: Removed TaskSet 4.0, whose tasks have all completed, from pool 
+26/12/03 13:52:43 INFO scheduler.DAGScheduler: ShuffleMapStage 4 (flatMap at SparkPageRank.scala:62) finished in 198.358 s
+26/12/03 13:52:43 INFO scheduler.DAGScheduler: looking for newly runnable stages
+26/12/03 13:52:43 INFO scheduler.DAGScheduler: running: Set()
+26/12/03 13:52:43 INFO scheduler.DAGScheduler: waiting: Set(ResultStage 5)
+26/12/03 13:52:43 INFO scheduler.DAGScheduler: failed: Set()
+26/12/03 13:52:43 INFO scheduler.DAGScheduler: Submitting ResultStage 5 (MapPartitionsRDD[29] at map at IOCommon.scala:61), which has no missing parents
+26/12/03 13:52:43 INFO memory.MemoryStore: Block broadcast_6 stored as values in memory (estimated size 73.7 KB, free 365.9 MB)
+26/12/03 13:52:43 INFO memory.MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 26.9 KB, free 365.9 MB)
+26/12/03 13:52:43 INFO storage.BlockManagerInfo: Added broadcast_6_piece0 in memory on 192.168.133.4:42917 (size: 26.9 KB, free: 366.2 MB)
+26/12/03 13:52:43 INFO spark.SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1012
+26/12/03 13:52:43 INFO scheduler.DAGScheduler: Submitting 16 missing tasks from ResultStage 5 (MapPartitionsRDD[29] at map at IOCommon.scala:61)
+26/12/03 13:52:43 INFO cluster.YarnScheduler: Adding task set 5.0 with 16 tasks
+26/12/03 13:52:43 INFO scheduler.TaskSetManager: Starting task 0.0 in stage 5.0 (TID 80, ubuntu, partition 0, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:43 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 80 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:43 INFO storage.BlockManagerInfo: Added broadcast_6_piece0 in memory on ubuntu:46283 (size: 26.9 KB, free: 2.9 GB)
+26/12/03 13:52:43 INFO spark.MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 192.168.133.4:42676
+26/12/03 13:52:43 INFO spark.MapOutputTrackerMaster: Size of output statuses for shuffle 0 is 150 bytes
+26/12/03 13:52:44 INFO scheduler.TaskSetManager: Starting task 1.0 in stage 5.0 (TID 81, ubuntu, partition 1, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:44 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 81 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:44 INFO scheduler.TaskSetManager: Finished task 0.0 in stage 5.0 (TID 80) in 1321 ms on ubuntu (1/16)
+26/12/03 13:52:45 INFO scheduler.TaskSetManager: Starting task 2.0 in stage 5.0 (TID 82, ubuntu, partition 2, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:45 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 82 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:45 INFO scheduler.TaskSetManager: Finished task 1.0 in stage 5.0 (TID 81) in 1037 ms on ubuntu (2/16)
+26/12/03 13:52:46 INFO scheduler.TaskSetManager: Starting task 3.0 in stage 5.0 (TID 83, ubuntu, partition 3, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:46 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 83 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:46 INFO scheduler.TaskSetManager: Finished task 2.0 in stage 5.0 (TID 82) in 1017 ms on ubuntu (3/16)
+26/12/03 13:52:48 INFO scheduler.TaskSetManager: Starting task 4.0 in stage 5.0 (TID 84, ubuntu, partition 4, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:48 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 84 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:48 INFO scheduler.TaskSetManager: Finished task 3.0 in stage 5.0 (TID 83) in 1062 ms on ubuntu (4/16)
+26/12/03 13:52:49 INFO scheduler.TaskSetManager: Starting task 5.0 in stage 5.0 (TID 85, ubuntu, partition 5, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:49 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 85 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:49 INFO scheduler.TaskSetManager: Finished task 4.0 in stage 5.0 (TID 84) in 1079 ms on ubuntu (5/16)
+26/12/03 13:52:50 INFO scheduler.TaskSetManager: Starting task 6.0 in stage 5.0 (TID 86, ubuntu, partition 6, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:50 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 86 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:50 INFO scheduler.TaskSetManager: Finished task 5.0 in stage 5.0 (TID 85) in 999 ms on ubuntu (6/16)
+26/12/03 13:52:51 INFO scheduler.TaskSetManager: Starting task 7.0 in stage 5.0 (TID 87, ubuntu, partition 7, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:51 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 87 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:51 INFO scheduler.TaskSetManager: Finished task 6.0 in stage 5.0 (TID 86) in 1000 ms on ubuntu (7/16)
+26/12/03 13:52:52 INFO scheduler.TaskSetManager: Starting task 8.0 in stage 5.0 (TID 88, ubuntu, partition 8, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:52 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 88 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:52 INFO scheduler.TaskSetManager: Finished task 7.0 in stage 5.0 (TID 87) in 963 ms on ubuntu (8/16)
+26/12/03 13:52:53 INFO scheduler.TaskSetManager: Starting task 9.0 in stage 5.0 (TID 89, ubuntu, partition 9, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:53 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 89 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:53 INFO scheduler.TaskSetManager: Finished task 8.0 in stage 5.0 (TID 88) in 1145 ms on ubuntu (9/16)
+26/12/03 13:52:54 INFO scheduler.TaskSetManager: Starting task 10.0 in stage 5.0 (TID 90, ubuntu, partition 10, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:54 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 90 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:54 INFO scheduler.TaskSetManager: Finished task 9.0 in stage 5.0 (TID 89) in 961 ms on ubuntu (10/16)
+26/12/03 13:52:55 INFO scheduler.TaskSetManager: Starting task 11.0 in stage 5.0 (TID 91, ubuntu, partition 11, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:55 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 91 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:55 INFO scheduler.TaskSetManager: Finished task 10.0 in stage 5.0 (TID 90) in 1110 ms on ubuntu (11/16)
+26/12/03 13:52:56 INFO scheduler.TaskSetManager: Starting task 12.0 in stage 5.0 (TID 92, ubuntu, partition 12, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:56 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 92 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:56 INFO scheduler.TaskSetManager: Finished task 11.0 in stage 5.0 (TID 91) in 938 ms on ubuntu (12/16)
+26/12/03 13:52:57 INFO scheduler.TaskSetManager: Starting task 13.0 in stage 5.0 (TID 93, ubuntu, partition 13, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:57 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 93 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:57 INFO scheduler.TaskSetManager: Finished task 12.0 in stage 5.0 (TID 92) in 962 ms on ubuntu (13/16)
+26/12/03 13:52:58 INFO scheduler.TaskSetManager: Starting task 14.0 in stage 5.0 (TID 94, ubuntu, partition 14, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:58 INFO scheduler.TaskSetManager: Finished task 13.0 in stage 5.0 (TID 93) in 1220 ms on ubuntu (14/16)
+26/12/03 13:52:58 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 94 on executor id: 1 hostname: ubuntu.
+26/12/03 13:52:59 INFO scheduler.TaskSetManager: Starting task 15.0 in stage 5.0 (TID 95, ubuntu, partition 15, NODE_LOCAL, 5267 bytes)
+26/12/03 13:52:59 INFO scheduler.TaskSetManager: Finished task 14.0 in stage 5.0 (TID 94) in 1179 ms on ubuntu (15/16)
+26/12/03 13:52:59 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Launching task 95 on executor id: 1 hostname: ubuntu.
+26/12/03 13:53:00 INFO scheduler.TaskSetManager: Finished task 15.0 in stage 5.0 (TID 95) in 1001 ms on ubuntu (16/16)
+26/12/03 13:53:00 INFO cluster.YarnScheduler: Removed TaskSet 5.0, whose tasks have all completed, from pool 
+26/12/03 13:53:00 INFO scheduler.DAGScheduler: ResultStage 5 (saveAsHadoopFile at IOCommon.scala:63) finished in 16.981 s
+26/12/03 13:53:00 INFO scheduler.DAGScheduler: Job 0 finished: saveAsHadoopFile at IOCommon.scala:63, took 1578.341256 s
+26/12/03 13:53:00 INFO server.ServerConnector: Stopped ServerConnector@51e4ccb3{HTTP/1.1}{0.0.0.0:4040}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@165b8a71{/stages/stage/kill,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@7fd4acee{/api,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@5b970f7{/,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@1a1da881{/static,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@119f1f2a{/executors/threadDump/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@3d08f3f5{/executors/threadDump,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@55795845{/executors/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@4fe89c24{/executors,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@5dbe30be{/environment/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@89c10b7{/environment,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@72bd06ca{/storage/rdd/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@625e134e{/storage/rdd,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@5cc126dc{/storage/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@7e809b79{/storage,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@226642a5{/stages/pool/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@77192705{/stages/pool,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@716a7124{/stages/stage/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@5241cf67{/stages/stage,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@6326d182{/stages/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@475835b1{/stages,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@4fad94a7{/jobs/job/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@36b0fcd5{/jobs/job,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@4eed46ee{/jobs/json,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO handler.ContextHandler: Stopped o.s.j.s.ServletContextHandler@fd0e5b6{/jobs,null,UNAVAILABLE}
+26/12/03 13:53:00 INFO ui.SparkUI: Stopped Spark web UI at http://192.168.133.4:4040
+26/12/03 13:53:00 INFO cluster.YarnClientSchedulerBackend: Interrupting monitor thread
+26/12/03 13:53:00 INFO cluster.YarnClientSchedulerBackend: Shutting down all executors
+26/12/03 13:53:00 INFO cluster.YarnSchedulerBackend$YarnDriverEndpoint: Asking each executor to shut down
+26/12/03 13:53:00 INFO cluster.SchedulerExtensionServices: Stopping SchedulerExtensionServices
+(serviceOption=None,
+ services=List(),
+ started=false)
+26/12/03 13:53:00 INFO cluster.YarnClientSchedulerBackend: Stopped
+26/12/03 13:53:00 INFO spark.MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/03 13:53:00 INFO memory.MemoryStore: MemoryStore cleared
+26/12/03 13:53:00 INFO storage.BlockManager: BlockManager stopped
+26/12/03 13:53:00 INFO storage.BlockManagerMaster: BlockManagerMaster stopped
+26/12/03 13:53:00 INFO scheduler.OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/03 13:53:00 INFO spark.SparkContext: Successfully stopped SparkContext
+26/12/03 13:53:00 INFO util.ShutdownHookManager: Shutdown hook called
+26/12/03 13:53:00 INFO util.ShutdownHookManager: Deleting directory /tmp/spark-930b5f00-c424-4252-9138-562d94fd5f4e
