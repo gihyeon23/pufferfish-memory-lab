@@ -1,0 +1,312 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/inuos/hadoop-data/nm-local-dir/usercache/inuos/filecache/14/__spark_libs__611053709065408557.zip/slf4j-log4j12-1.7.16.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/local/hadoop-2.4.0/share/hadoop/common/lib/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+26/12/03 00:14:56 INFO executor.CoarseGrainedExecutorBackend: Started daemon with process name: 10@ubuntu
+26/12/03 00:14:56 INFO util.SignalUtils: Registered signal handler for TERM
+26/12/03 00:14:56 INFO util.SignalUtils: Registered signal handler for HUP
+26/12/03 00:14:56 INFO util.SignalUtils: Registered signal handler for INT
+26/12/03 00:14:56 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/03 00:14:56 INFO spark.SecurityManager: Changing view acls to: root,inuos
+26/12/03 00:14:56 INFO spark.SecurityManager: Changing modify acls to: root,inuos
+26/12/03 00:14:56 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/03 00:14:56 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/03 00:14:56 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(root, inuos); groups with view permissions: Set(); users  with modify permissions: Set(root, inuos); groups with modify permissions: Set()
+26/12/03 00:14:57 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:46464 after 126 ms (0 ms spent in bootstraps)
+26/12/03 00:14:57 INFO spark.SecurityManager: Changing view acls to: root,inuos
+26/12/03 00:14:57 INFO spark.SecurityManager: Changing modify acls to: root,inuos
+26/12/03 00:14:57 INFO spark.SecurityManager: Changing view acls groups to: 
+26/12/03 00:14:57 INFO spark.SecurityManager: Changing modify acls groups to: 
+26/12/03 00:14:57 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(root, inuos); groups with view permissions: Set(); users  with modify permissions: Set(root, inuos); groups with modify permissions: Set()
+26/12/03 00:14:57 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:46464 after 1 ms (0 ms spent in bootstraps)
+26/12/03 00:14:57 INFO storage.DiskBlockManager: Created local directory at /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/blockmgr-af44ab42-a97a-405b-82a7-1c33cf352edb
+26/12/03 00:14:57 INFO memory.MemoryStore: MemoryStore started with capacity 8.4 GB
+26/12/03 00:14:57 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.133.4:46464
+26/12/03 00:14:57 INFO executor.CoarseGrainedExecutorBackend: Successfully registered with driver
+26/12/03 00:14:57 INFO executor.Executor: Starting executor ID 4 on host ubuntu
+26/12/03 00:14:58 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40095.
+26/12/03 00:14:58 INFO netty.NettyBlockTransferService: Server created on ubuntu:40095
+26/12/03 00:14:58 INFO storage.BlockManagerMaster: Registering BlockManager BlockManagerId(4, ubuntu, 40095)
+26/12/03 00:14:58 INFO storage.BlockManagerMaster: Registered BlockManager BlockManagerId(4, ubuntu, 40095)
+26/12/03 00:14:58 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 697
+26/12/03 00:14:58 INFO executor.Executor: Running task 44.1 in stage 13.0 (TID 697)
+26/12/03 00:14:58 INFO executor.Executor: Fetching spark://192.168.133.4:46464/jars/sparkbench-assembly-6.0-dist.jar with timestamp 1796273671671
+26/12/03 00:14:58 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:46464 after 2 ms (0 ms spent in bootstraps)
+26/12/03 00:14:58 INFO util.Utils: Fetching spark://192.168.133.4:46464/jars/sparkbench-assembly-6.0-dist.jar to /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/spark-6db69a3f-8fc8-44c3-a3af-a23373a079d8/fetchFileTemp1635661306742698696.tmp
+26/12/03 00:14:58 INFO util.Utils: Copying /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/spark-6db69a3f-8fc8-44c3-a3af-a23373a079d8/-15741604981796273671671_cache to /home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/container_1794543422643_0104_01_000005/./sparkbench-assembly-6.0-dist.jar
+26/12/03 00:14:58 INFO executor.Executor: Adding file:/home/inuos/hadoop-data/nm-local-dir/usercache/inuos/appcache/application_1794543422643_0104/container_1794543422643_0104_01_000005/./sparkbench-assembly-6.0-dist.jar to class loader
+26/12/03 00:14:58 INFO spark.MapOutputTrackerWorker: Updating epoch to 3 and clearing cache
+26/12/03 00:14:58 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 20
+26/12/03 00:14:58 INFO client.TransportClientFactory: Successfully created connection to /192.168.133.4:45582 after 2 ms (0 ms spent in bootstraps)
+26/12/03 00:14:58 INFO memory.MemoryStore: Block broadcast_20_piece0 stored as bytes in memory (estimated size 3.2 KB, free 8.4 GB)
+26/12/03 00:14:58 INFO broadcast.TorrentBroadcast: Reading broadcast variable 20 took 111 ms
+26/12/03 00:14:58 INFO memory.MemoryStore: Block broadcast_20 stored as values in memory (estimated size 6.0 KB, free 8.4 GB)
+26/12/03 00:14:58 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00004:536870912+134217728
+26/12/03 00:14:58 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 0
+26/12/03 00:14:58 INFO memory.MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 23.3 KB, free 8.4 GB)
+26/12/03 00:14:58 INFO broadcast.TorrentBroadcast: Reading broadcast variable 0 took 9 ms
+26/12/03 00:14:59 INFO memory.MemoryStore: Block broadcast_0 stored as values in memory (estimated size 294.8 KB, free 8.4 GB)
+26/12/03 00:14:59 INFO Configuration.deprecation: mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+26/12/03 00:14:59 INFO Configuration.deprecation: mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+26/12/03 00:14:59 INFO Configuration.deprecation: mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+26/12/03 00:14:59 INFO Configuration.deprecation: mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+26/12/03 00:14:59 INFO Configuration.deprecation: mapred.job.id is deprecated. Instead, use mapreduce.job.id
+26/12/03 00:15:02 INFO memory.MemoryStore: Block rdd_2_44 stored as values in memory (estimated size 124.9 MB, free 8.2 GB)
+26/12/03 00:15:02 INFO storage.BlockManager: Found block rdd_2_44 locally
+26/12/03 00:15:02 INFO memory.MemoryStore: Block rdd_3_44 stored as values in memory (estimated size 5.1 MB, free 8.2 GB)
+26/12/03 00:15:02 INFO broadcast.TorrentBroadcast: Started reading broadcast variable 19
+26/12/03 00:15:02 INFO memory.MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 19.0 KB, free 8.2 GB)
+26/12/03 00:15:02 INFO broadcast.TorrentBroadcast: Reading broadcast variable 19 took 11 ms
+26/12/03 00:15:02 INFO memory.MemoryStore: Block broadcast_19 stored as values in memory (estimated size 23.8 KB, free 8.2 GB)
+26/12/03 00:15:02 WARN netlib.BLAS: Failed to load implementation from: com.github.fommil.netlib.NativeSystemBLAS
+26/12/03 00:15:02 WARN netlib.BLAS: Failed to load implementation from: com.github.fommil.netlib.NativeRefBLAS
+26/12/03 00:15:05 INFO executor.Executor: Finished task 44.1 in stage 13.0 (TID 697). 2881 bytes result sent to driver
+26/12/03 00:15:05 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 698
+26/12/03 00:15:05 INFO executor.Executor: Running task 18.1 in stage 13.0 (TID 698)
+26/12/03 00:15:05 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:1073741824+134217728
+26/12/03 00:15:07 INFO memory.MemoryStore: Block rdd_2_18 stored as values in memory (estimated size 124.9 MB, free 8.1 GB)
+26/12/03 00:15:07 INFO storage.BlockManager: Found block rdd_2_18 locally
+26/12/03 00:15:08 INFO memory.MemoryStore: Block rdd_3_18 stored as values in memory (estimated size 5.1 MB, free 8.1 GB)
+26/12/03 00:15:10 INFO executor.Executor: Finished task 18.1 in stage 13.0 (TID 698). 2373 bytes result sent to driver
+26/12/03 00:15:10 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 699
+26/12/03 00:15:10 INFO executor.Executor: Running task 0.1 in stage 13.0 (TID 699)
+26/12/03 00:15:10 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:0+134217728
+26/12/03 00:15:16 INFO memory.MemoryStore: Block rdd_2_0 stored as values in memory (estimated size 124.9 MB, free 8.0 GB)
+26/12/03 00:15:16 INFO storage.BlockManager: Found block rdd_2_0 locally
+26/12/03 00:15:17 INFO memory.MemoryStore: Block rdd_3_0 stored as values in memory (estimated size 5.1 MB, free 8.0 GB)
+26/12/03 00:15:23 INFO executor.Executor: Finished task 0.1 in stage 13.0 (TID 699). 2373 bytes result sent to driver
+26/12/03 00:15:23 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 700
+26/12/03 00:15:23 INFO executor.Executor: Running task 9.1 in stage 13.0 (TID 700)
+26/12/03 00:15:23 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:1207959552+77276906
+26/12/03 00:15:25 INFO memory.MemoryStore: Block rdd_2_9 stored as values in memory (estimated size 71.9 MB, free 7.9 GB)
+26/12/03 00:15:25 INFO storage.BlockManager: Found block rdd_2_9 locally
+26/12/03 00:15:25 INFO memory.MemoryStore: Block rdd_3_9 stored as values in memory (estimated size 2.9 MB, free 7.9 GB)
+26/12/03 00:15:26 INFO executor.Executor: Finished task 9.1 in stage 13.0 (TID 700). 2300 bytes result sent to driver
+26/12/03 00:15:26 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 701
+26/12/03 00:15:26 INFO executor.Executor: Running task 27.1 in stage 13.0 (TID 701)
+26/12/03 00:15:26 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:939524096+134217728
+26/12/03 00:15:32 INFO memory.MemoryStore: Block rdd_2_27 stored as values in memory (estimated size 124.9 MB, free 7.8 GB)
+26/12/03 00:15:32 INFO storage.BlockManager: Found block rdd_2_27 locally
+26/12/03 00:15:32 INFO memory.MemoryStore: Block rdd_3_27 stored as values in memory (estimated size 5.1 MB, free 7.8 GB)
+26/12/03 00:15:33 INFO executor.Executor: Finished task 27.1 in stage 13.0 (TID 701). 2373 bytes result sent to driver
+26/12/03 00:15:33 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 702
+26/12/03 00:15:33 INFO executor.Executor: Running task 36.1 in stage 13.0 (TID 702)
+26/12/03 00:15:33 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:805306368+134217728
+26/12/03 00:15:36 INFO memory.MemoryStore: Block rdd_2_36 stored as values in memory (estimated size 124.9 MB, free 7.7 GB)
+26/12/03 00:15:36 INFO storage.BlockManager: Found block rdd_2_36 locally
+26/12/03 00:15:36 INFO memory.MemoryStore: Block rdd_3_36 stored as values in memory (estimated size 5.1 MB, free 7.6 GB)
+26/12/03 00:15:43 INFO executor.Executor: Finished task 36.1 in stage 13.0 (TID 702). 2373 bytes result sent to driver
+26/12/03 00:15:43 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 703
+26/12/03 00:15:43 INFO executor.Executor: Running task 15.1 in stage 13.0 (TID 703)
+26/12/03 00:15:43 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:671088640+134217728
+26/12/03 00:15:45 INFO memory.MemoryStore: Block rdd_2_15 stored as values in memory (estimated size 124.9 MB, free 7.5 GB)
+26/12/03 00:15:45 INFO storage.BlockManager: Found block rdd_2_15 locally
+26/12/03 00:15:45 INFO memory.MemoryStore: Block rdd_3_15 stored as values in memory (estimated size 5.1 MB, free 7.5 GB)
+26/12/03 00:15:47 INFO executor.Executor: Finished task 15.1 in stage 13.0 (TID 703). 2300 bytes result sent to driver
+26/12/03 00:15:47 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 704
+26/12/03 00:15:47 INFO executor.Executor: Running task 42.1 in stage 13.0 (TID 704)
+26/12/03 00:15:47 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00004:268435456+134217728
+26/12/03 00:15:53 INFO memory.MemoryStore: Block rdd_2_42 stored as values in memory (estimated size 124.9 MB, free 7.4 GB)
+26/12/03 00:15:53 INFO storage.BlockManager: Found block rdd_2_42 locally
+26/12/03 00:15:53 INFO memory.MemoryStore: Block rdd_3_42 stored as values in memory (estimated size 5.1 MB, free 7.4 GB)
+26/12/03 00:15:56 INFO executor.Executor: Finished task 42.1 in stage 13.0 (TID 704). 2373 bytes result sent to driver
+26/12/03 00:15:56 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 705
+26/12/03 00:15:56 INFO executor.Executor: Running task 24.1 in stage 13.0 (TID 705)
+26/12/03 00:15:56 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:536870912+134217728
+26/12/03 00:15:58 INFO memory.MemoryStore: Block rdd_2_24 stored as values in memory (estimated size 124.9 MB, free 7.3 GB)
+26/12/03 00:15:58 INFO storage.BlockManager: Found block rdd_2_24 locally
+26/12/03 00:15:58 INFO memory.MemoryStore: Block rdd_3_24 stored as values in memory (estimated size 5.1 MB, free 7.3 GB)
+26/12/03 00:16:00 INFO executor.Executor: Finished task 24.1 in stage 13.0 (TID 705). 2300 bytes result sent to driver
+26/12/03 00:16:00 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 706
+26/12/03 00:16:00 INFO executor.Executor: Running task 6.1 in stage 13.0 (TID 706)
+26/12/03 00:16:00 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:805306368+134217728
+26/12/03 00:16:03 INFO memory.MemoryStore: Block rdd_2_6 stored as values in memory (estimated size 124.9 MB, free 7.1 GB)
+26/12/03 00:16:03 INFO storage.BlockManager: Found block rdd_2_6 locally
+26/12/03 00:16:03 INFO memory.MemoryStore: Block rdd_3_6 stored as values in memory (estimated size 5.1 MB, free 7.1 GB)
+26/12/03 00:16:04 INFO executor.Executor: Finished task 6.1 in stage 13.0 (TID 706). 2373 bytes result sent to driver
+26/12/03 00:16:04 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 707
+26/12/03 00:16:04 INFO executor.Executor: Running task 33.1 in stage 13.0 (TID 707)
+26/12/03 00:16:04 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:402653184+134217728
+26/12/03 00:16:06 INFO memory.MemoryStore: Block rdd_2_33 stored as values in memory (estimated size 124.9 MB, free 7.0 GB)
+26/12/03 00:16:06 INFO storage.BlockManager: Found block rdd_2_33 locally
+26/12/03 00:16:07 INFO memory.MemoryStore: Block rdd_3_33 stored as values in memory (estimated size 5.1 MB, free 7.0 GB)
+26/12/03 00:16:15 INFO executor.Executor: Finished task 33.1 in stage 13.0 (TID 707). 2373 bytes result sent to driver
+26/12/03 00:16:15 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 708
+26/12/03 00:16:15 INFO executor.Executor: Running task 21.1 in stage 13.0 (TID 708)
+26/12/03 00:16:15 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:134217728+134217728
+26/12/03 00:16:18 INFO memory.MemoryStore: Block rdd_2_21 stored as values in memory (estimated size 124.9 MB, free 6.9 GB)
+26/12/03 00:16:18 INFO storage.BlockManager: Found block rdd_2_21 locally
+26/12/03 00:16:18 INFO memory.MemoryStore: Block rdd_3_21 stored as values in memory (estimated size 5.1 MB, free 6.9 GB)
+26/12/03 00:16:20 INFO executor.Executor: Finished task 21.1 in stage 13.0 (TID 708). 2300 bytes result sent to driver
+26/12/03 00:16:20 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 709
+26/12/03 00:16:20 INFO executor.Executor: Running task 3.1 in stage 13.0 (TID 709)
+26/12/03 00:16:20 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:402653184+134217728
+26/12/03 00:16:23 INFO memory.MemoryStore: Block rdd_2_3 stored as values in memory (estimated size 124.9 MB, free 6.8 GB)
+26/12/03 00:16:23 INFO storage.BlockManager: Found block rdd_2_3 locally
+26/12/03 00:16:23 INFO memory.MemoryStore: Block rdd_3_3 stored as values in memory (estimated size 5.1 MB, free 6.8 GB)
+26/12/03 00:16:24 INFO executor.Executor: Finished task 3.1 in stage 13.0 (TID 709). 2300 bytes result sent to driver
+26/12/03 00:16:25 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 710
+26/12/03 00:16:25 INFO executor.Executor: Running task 12.1 in stage 13.0 (TID 710)
+26/12/03 00:16:25 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:268435456+134217728
+26/12/03 00:16:27 INFO memory.MemoryStore: Block rdd_2_12 stored as values in memory (estimated size 124.9 MB, free 6.6 GB)
+26/12/03 00:16:27 INFO storage.BlockManager: Found block rdd_2_12 locally
+26/12/03 00:16:28 INFO memory.MemoryStore: Block rdd_3_12 stored as values in memory (estimated size 5.1 MB, free 6.6 GB)
+26/12/03 00:16:30 INFO executor.Executor: Finished task 12.1 in stage 13.0 (TID 710). 2300 bytes result sent to driver
+26/12/03 00:16:30 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 711
+26/12/03 00:16:30 INFO executor.Executor: Running task 30.1 in stage 13.0 (TID 711)
+26/12/03 00:16:30 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:0+134217728
+26/12/03 00:16:32 INFO memory.MemoryStore: Block rdd_2_30 stored as values in memory (estimated size 124.9 MB, free 6.5 GB)
+26/12/03 00:16:32 INFO storage.BlockManager: Found block rdd_2_30 locally
+26/12/03 00:16:33 INFO memory.MemoryStore: Block rdd_3_30 stored as values in memory (estimated size 5.1 MB, free 6.5 GB)
+26/12/03 00:16:35 INFO executor.Executor: Finished task 30.1 in stage 13.0 (TID 711). 2300 bytes result sent to driver
+26/12/03 00:16:40 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 712
+26/12/03 00:16:40 INFO executor.Executor: Running task 39.1 in stage 13.0 (TID 712)
+26/12/03 00:16:40 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:1207959552+77276906
+26/12/03 00:16:41 INFO memory.MemoryStore: Block rdd_2_39 stored as values in memory (estimated size 71.9 MB, free 6.4 GB)
+26/12/03 00:16:41 INFO storage.BlockManager: Found block rdd_2_39 locally
+26/12/03 00:16:41 INFO memory.MemoryStore: Block rdd_3_39 stored as values in memory (estimated size 2.9 MB, free 6.4 GB)
+26/12/03 00:16:42 INFO executor.Executor: Finished task 39.1 in stage 13.0 (TID 712). 2300 bytes result sent to driver
+26/12/03 00:16:42 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 713
+26/12/03 00:16:42 INFO executor.Executor: Running task 4.1 in stage 13.0 (TID 713)
+26/12/03 00:16:42 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:536870912+134217728
+26/12/03 00:16:45 INFO memory.MemoryStore: Block rdd_2_4 stored as values in memory (estimated size 124.9 MB, free 6.3 GB)
+26/12/03 00:16:45 INFO storage.BlockManager: Found block rdd_2_4 locally
+26/12/03 00:16:45 INFO memory.MemoryStore: Block rdd_3_4 stored as values in memory (estimated size 5.1 MB, free 6.3 GB)
+26/12/03 00:16:47 INFO executor.Executor: Finished task 4.1 in stage 13.0 (TID 713). 2300 bytes result sent to driver
+26/12/03 00:16:47 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 714
+26/12/03 00:16:47 INFO executor.Executor: Running task 22.1 in stage 13.0 (TID 714)
+26/12/03 00:16:47 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:268435456+134217728
+26/12/03 00:16:54 INFO memory.MemoryStore: Block rdd_2_22 stored as values in memory (estimated size 124.9 MB, free 6.2 GB)
+26/12/03 00:16:54 INFO storage.BlockManager: Found block rdd_2_22 locally
+26/12/03 00:16:54 INFO memory.MemoryStore: Block rdd_3_22 stored as values in memory (estimated size 5.1 MB, free 6.2 GB)
+26/12/03 00:16:56 INFO executor.Executor: Finished task 22.1 in stage 13.0 (TID 714). 2373 bytes result sent to driver
+26/12/03 00:16:56 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 715
+26/12/03 00:16:56 INFO executor.Executor: Running task 13.1 in stage 13.0 (TID 715)
+26/12/03 00:16:56 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:402653184+134217728
+26/12/03 00:16:58 INFO memory.MemoryStore: Block rdd_2_13 stored as values in memory (estimated size 124.9 MB, free 6.1 GB)
+26/12/03 00:16:58 INFO storage.BlockManager: Found block rdd_2_13 locally
+26/12/03 00:16:58 INFO memory.MemoryStore: Block rdd_3_13 stored as values in memory (estimated size 5.1 MB, free 6.1 GB)
+26/12/03 00:17:00 INFO executor.Executor: Finished task 13.1 in stage 13.0 (TID 715). 2300 bytes result sent to driver
+26/12/03 00:17:00 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 716
+26/12/03 00:17:00 INFO executor.Executor: Running task 10.1 in stage 13.0 (TID 716)
+26/12/03 00:17:00 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:0+134217728
+26/12/03 00:17:03 INFO memory.MemoryStore: Block rdd_2_10 stored as values in memory (estimated size 124.9 MB, free 5.9 GB)
+26/12/03 00:17:03 INFO storage.BlockManager: Found block rdd_2_10 locally
+26/12/03 00:17:03 INFO memory.MemoryStore: Block rdd_3_10 stored as values in memory (estimated size 5.1 MB, free 5.9 GB)
+26/12/03 00:17:05 INFO executor.Executor: Finished task 10.1 in stage 13.0 (TID 716). 2300 bytes result sent to driver
+26/12/03 00:17:05 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 717
+26/12/03 00:17:05 INFO executor.Executor: Running task 37.1 in stage 13.0 (TID 717)
+26/12/03 00:17:05 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:939524096+134217728
+26/12/03 00:17:08 INFO memory.MemoryStore: Block rdd_2_37 stored as values in memory (estimated size 124.9 MB, free 5.8 GB)
+26/12/03 00:17:08 INFO storage.BlockManager: Found block rdd_2_37 locally
+26/12/03 00:17:08 INFO memory.MemoryStore: Block rdd_3_37 stored as values in memory (estimated size 5.1 MB, free 5.8 GB)
+26/12/03 00:17:10 INFO executor.Executor: Finished task 37.1 in stage 13.0 (TID 717). 2373 bytes result sent to driver
+26/12/03 00:17:10 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 718
+26/12/03 00:17:10 INFO executor.Executor: Running task 19.1 in stage 13.0 (TID 718)
+26/12/03 00:17:10 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:1207959552+77276906
+26/12/03 00:17:11 INFO memory.MemoryStore: Block rdd_2_19 stored as values in memory (estimated size 71.9 MB, free 5.7 GB)
+26/12/03 00:17:11 INFO storage.BlockManager: Found block rdd_2_19 locally
+26/12/03 00:17:11 INFO memory.MemoryStore: Block rdd_3_19 stored as values in memory (estimated size 2.9 MB, free 5.7 GB)
+26/12/03 00:17:13 INFO executor.Executor: Finished task 19.1 in stage 13.0 (TID 718). 2300 bytes result sent to driver
+26/12/03 00:17:13 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 719
+26/12/03 00:17:13 INFO executor.Executor: Running task 28.1 in stage 13.0 (TID 719)
+26/12/03 00:17:13 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:1073741824+134217728
+26/12/03 00:17:15 INFO memory.MemoryStore: Block rdd_2_28 stored as values in memory (estimated size 124.9 MB, free 5.6 GB)
+26/12/03 00:17:15 INFO storage.BlockManager: Found block rdd_2_28 locally
+26/12/03 00:17:15 INFO memory.MemoryStore: Block rdd_3_28 stored as values in memory (estimated size 5.1 MB, free 5.6 GB)
+26/12/03 00:17:17 INFO executor.Executor: Finished task 28.1 in stage 13.0 (TID 719). 2373 bytes result sent to driver
+26/12/03 00:17:17 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 720
+26/12/03 00:17:17 INFO executor.Executor: Running task 1.1 in stage 13.0 (TID 720)
+26/12/03 00:17:17 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:134217728+134217728
+26/12/03 00:17:19 INFO memory.MemoryStore: Block rdd_2_1 stored as values in memory (estimated size 124.9 MB, free 5.5 GB)
+26/12/03 00:17:19 INFO storage.BlockManager: Found block rdd_2_1 locally
+26/12/03 00:17:19 INFO memory.MemoryStore: Block rdd_3_1 stored as values in memory (estimated size 5.1 MB, free 5.5 GB)
+26/12/03 00:17:21 INFO executor.Executor: Finished task 1.1 in stage 13.0 (TID 720). 2300 bytes result sent to driver
+26/12/03 00:17:21 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 721
+26/12/03 00:17:21 INFO executor.Executor: Running task 16.1 in stage 13.0 (TID 721)
+26/12/03 00:17:21 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:805306368+134217728
+26/12/03 00:17:23 INFO memory.MemoryStore: Block rdd_2_16 stored as values in memory (estimated size 124.9 MB, free 5.3 GB)
+26/12/03 00:17:23 INFO storage.BlockManager: Found block rdd_2_16 locally
+26/12/03 00:17:23 INFO memory.MemoryStore: Block rdd_3_16 stored as values in memory (estimated size 5.1 MB, free 5.3 GB)
+26/12/03 00:17:25 INFO executor.Executor: Finished task 16.1 in stage 13.0 (TID 721). 2373 bytes result sent to driver
+26/12/03 00:17:25 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 722
+26/12/03 00:17:25 INFO executor.Executor: Running task 7.1 in stage 13.0 (TID 722)
+26/12/03 00:17:25 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:939524096+134217728
+26/12/03 00:17:27 INFO memory.MemoryStore: Block rdd_2_7 stored as values in memory (estimated size 124.9 MB, free 5.2 GB)
+26/12/03 00:17:27 INFO storage.BlockManager: Found block rdd_2_7 locally
+26/12/03 00:17:28 INFO memory.MemoryStore: Block rdd_3_7 stored as values in memory (estimated size 5.1 MB, free 5.2 GB)
+26/12/03 00:17:29 INFO executor.Executor: Finished task 7.1 in stage 13.0 (TID 722). 2300 bytes result sent to driver
+26/12/03 00:17:29 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 723
+26/12/03 00:17:29 INFO executor.Executor: Running task 25.1 in stage 13.0 (TID 723)
+26/12/03 00:17:29 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:671088640+134217728
+26/12/03 00:17:37 INFO memory.MemoryStore: Block rdd_2_25 stored as values in memory (estimated size 124.9 MB, free 5.1 GB)
+26/12/03 00:17:37 INFO storage.BlockManager: Found block rdd_2_25 locally
+26/12/03 00:17:37 INFO memory.MemoryStore: Block rdd_3_25 stored as values in memory (estimated size 5.1 MB, free 5.1 GB)
+26/12/03 00:17:38 INFO executor.Executor: Finished task 25.1 in stage 13.0 (TID 723). 2373 bytes result sent to driver
+26/12/03 00:17:38 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 724
+26/12/03 00:17:38 INFO executor.Executor: Running task 34.1 in stage 13.0 (TID 724)
+26/12/03 00:17:38 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:536870912+134217728
+26/12/03 00:17:41 INFO memory.MemoryStore: Block rdd_2_34 stored as values in memory (estimated size 124.9 MB, free 5.0 GB)
+26/12/03 00:17:41 INFO storage.BlockManager: Found block rdd_2_34 locally
+26/12/03 00:17:41 INFO memory.MemoryStore: Block rdd_3_34 stored as values in memory (estimated size 5.1 MB, free 5.0 GB)
+26/12/03 00:17:43 INFO executor.Executor: Finished task 34.1 in stage 13.0 (TID 724). 2300 bytes result sent to driver
+26/12/03 00:17:43 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 725
+26/12/03 00:17:43 INFO executor.Executor: Running task 43.1 in stage 13.0 (TID 725)
+26/12/03 00:17:43 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00004:402653184+134217728
+26/12/03 00:17:46 INFO memory.MemoryStore: Block rdd_2_43 stored as values in memory (estimated size 124.9 MB, free 4.8 GB)
+26/12/03 00:17:46 INFO storage.BlockManager: Found block rdd_2_43 locally
+26/12/03 00:17:46 INFO memory.MemoryStore: Block rdd_3_43 stored as values in memory (estimated size 5.1 MB, free 4.8 GB)
+26/12/03 00:17:48 INFO executor.Executor: Finished task 43.1 in stage 13.0 (TID 725). 2373 bytes result sent to driver
+26/12/03 00:17:48 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 726
+26/12/03 00:17:48 INFO executor.Executor: Running task 40.1 in stage 13.0 (TID 726)
+26/12/03 00:17:48 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00004:0+134217728
+26/12/03 00:17:51 INFO memory.MemoryStore: Block rdd_2_40 stored as values in memory (estimated size 124.9 MB, free 4.7 GB)
+26/12/03 00:17:51 INFO storage.BlockManager: Found block rdd_2_40 locally
+26/12/03 00:17:51 INFO memory.MemoryStore: Block rdd_3_40 stored as values in memory (estimated size 5.1 MB, free 4.7 GB)
+26/12/03 00:17:53 INFO executor.Executor: Finished task 40.1 in stage 13.0 (TID 726). 2300 bytes result sent to driver
+26/12/03 00:17:53 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 727
+26/12/03 00:17:53 INFO executor.Executor: Running task 31.1 in stage 13.0 (TID 727)
+26/12/03 00:17:53 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:134217728+134217728
+26/12/03 00:17:56 INFO memory.MemoryStore: Block rdd_2_31 stored as values in memory (estimated size 124.9 MB, free 4.6 GB)
+26/12/03 00:17:56 INFO storage.BlockManager: Found block rdd_2_31 locally
+26/12/03 00:17:56 INFO memory.MemoryStore: Block rdd_3_31 stored as values in memory (estimated size 5.1 MB, free 4.6 GB)
+26/12/03 00:17:58 INFO executor.Executor: Finished task 31.1 in stage 13.0 (TID 727). 2373 bytes result sent to driver
+26/12/03 00:17:58 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 728
+26/12/03 00:17:58 INFO executor.Executor: Running task 5.1 in stage 13.0 (TID 728)
+26/12/03 00:17:58 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00000:671088640+134217728
+26/12/03 00:18:00 INFO memory.MemoryStore: Block rdd_2_5 stored as values in memory (estimated size 124.9 MB, free 4.5 GB)
+26/12/03 00:18:00 INFO storage.BlockManager: Found block rdd_2_5 locally
+26/12/03 00:18:01 INFO memory.MemoryStore: Block rdd_3_5 stored as values in memory (estimated size 5.1 MB, free 4.5 GB)
+26/12/03 00:18:02 INFO executor.Executor: Finished task 5.1 in stage 13.0 (TID 728). 2373 bytes result sent to driver
+26/12/03 00:18:02 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 729
+26/12/03 00:18:02 INFO executor.Executor: Running task 23.1 in stage 13.0 (TID 729)
+26/12/03 00:18:02 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00002:402653184+134217728
+26/12/03 00:18:04 INFO memory.MemoryStore: Block rdd_2_23 stored as values in memory (estimated size 124.9 MB, free 4.3 GB)
+26/12/03 00:18:04 INFO storage.BlockManager: Found block rdd_2_23 locally
+26/12/03 00:18:04 INFO memory.MemoryStore: Block rdd_3_23 stored as values in memory (estimated size 5.1 MB, free 4.3 GB)
+26/12/03 00:18:06 INFO executor.Executor: Finished task 23.1 in stage 13.0 (TID 729). 2300 bytes result sent to driver
+26/12/03 00:18:06 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 730
+26/12/03 00:18:06 INFO executor.Executor: Running task 14.1 in stage 13.0 (TID 730)
+26/12/03 00:18:06 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:536870912+134217728
+26/12/03 00:18:08 INFO memory.MemoryStore: Block rdd_2_14 stored as values in memory (estimated size 124.9 MB, free 4.2 GB)
+26/12/03 00:18:08 INFO storage.BlockManager: Found block rdd_2_14 locally
+26/12/03 00:18:08 INFO memory.MemoryStore: Block rdd_3_14 stored as values in memory (estimated size 5.1 MB, free 4.2 GB)
+26/12/03 00:18:11 INFO executor.Executor: Finished task 14.1 in stage 13.0 (TID 730). 2460 bytes result sent to driver
+26/12/03 00:18:11 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 731
+26/12/03 00:18:11 INFO executor.Executor: Running task 32.1 in stage 13.0 (TID 731)
+26/12/03 00:18:11 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00003:268435456+134217728
+26/12/03 00:18:13 INFO memory.MemoryStore: Block rdd_2_32 stored as values in memory (estimated size 124.9 MB, free 4.1 GB)
+26/12/03 00:18:13 INFO storage.BlockManager: Found block rdd_2_32 locally
+26/12/03 00:18:13 INFO memory.MemoryStore: Block rdd_3_32 stored as values in memory (estimated size 5.1 MB, free 4.1 GB)
+26/12/03 00:18:15 INFO executor.Executor: Finished task 32.1 in stage 13.0 (TID 731). 2373 bytes result sent to driver
+26/12/03 00:18:15 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 732
+26/12/03 00:18:15 INFO executor.Executor: Running task 41.1 in stage 13.0 (TID 732)
+26/12/03 00:18:15 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00004:134217728+134217728
+26/12/03 00:18:23 INFO memory.MemoryStore: Block rdd_2_41 stored as values in memory (estimated size 124.9 MB, free 4.0 GB)
+26/12/03 00:18:23 INFO storage.BlockManager: Found block rdd_2_41 locally
+26/12/03 00:18:24 INFO memory.MemoryStore: Block rdd_3_41 stored as values in memory (estimated size 5.1 MB, free 3.9 GB)
+26/12/03 00:18:26 INFO executor.Executor: Finished task 41.1 in stage 13.0 (TID 732). 2373 bytes result sent to driver
+26/12/03 00:18:26 INFO executor.CoarseGrainedExecutorBackend: Got assigned task 733
+26/12/03 00:18:26 INFO executor.Executor: Running task 11.1 in stage 13.0 (TID 733)
+26/12/03 00:18:26 INFO rdd.HadoopRDD: Input split: hdfs://ubuntu:9000/HiBench/Kmeans/Input/samples/part-00001:134217728+134217728

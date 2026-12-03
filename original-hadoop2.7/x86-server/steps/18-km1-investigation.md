@@ -122,3 +122,17 @@
 
 - PR은 먼저 출발해도 증가 모양이 같음 (시작 후 2분 5.6GB, 4분 7.2GB) → PR 증가 속도는 경쟁과 무관한 PR 자체 성질
 - 앞서 출발해도 PR이 puff를 더 가져가지 않아 KM1이 오히려 더 큼
+
+### KGC-r1 — K6 조건 + executor GC 로그 (`GC_LOG=1`), `runs/18/KGC-r1/`
+
+- heartbeat 시간 초과 2회 (KM2 executor #2·#5). 이번엔 KM1은 살아남음
+- GC 로그 (`userlogs-application_…0104/container_…_00000N/stdout`, 시각은 컨테이너 기준 -0500 = KST-14h):
+
+| executor | 마지막 GC 로그 줄 (KST) | 상태 | Spark 판정 |
+|---|---|---|---|
+| KM2 #2 | 13:57:34 `[Full GC` **시작 후 끝나지 않음** | quota 1000, cpu 0, swap 430~520MB (`watch.log`) | 13:59:31 "heartbeat timed out after 124949 ms" |
+| KM2 #5 | 14:18:28 `[GC` 시작 후 끝나지 않음 | suspend | 14:20:31 "after 128446 ms" |
+
+- 직전 GC도 매우 느림: young GC real 25.8초·15.7초, Full GC 12.7초 (sys > user → swap 대기)
+- **결론 [실측]**: heartbeat 시간 초과 = suspend(1% CPU) + swap 중 stop-the-world GC가 2분 넘게 안 끝남. 논문 [p.261] "1% CPU로도 heartbeat 유지"는 우리 환경(Spark 2.0.1, Parallel GC, 힙 16GB)에서는 GC 중엔 성립 안 함
+- 남은 차이 **추측**: 논문 환경의 GC 종류·힙 크기·swap 장치 속도가 다를 수 있음 (논문에 명시 없음)
