@@ -85,3 +85,22 @@
 | PR 캐시 시점 | Spark 2.0.1 `SparkPageRank.scala` ([원본](https://raw.githubusercontent.com/apache/spark/v2.0.1/examples/src/main/scala/org/apache/spark/examples/SparkPageRank.scala)): `links = ...distinct().groupByKey().cache()`, action은 마지막 `ranks.collect()` 하나 → links는 그 job 안에서 파티션별로 계산되며 캐시에 쌓임 | 1코어 → 파티션을 하나씩 처리 (**추측**: 그래서 PR 메모리가 천천히 늘어남) |
 
 - **추측**: 논문 환경에선 1% CPU로도 heartbeat가 유지됐지만, 우리는 swap 중인 16GB 힙 JVM이 1% CPU에 묶이며 GC 등 JVM 전체 정지가 120초를 넘긴 것으로 보임 (LinkedIn 사례와 같은 방향). GC 로그가 없어 직접 확인은 못함
+
+## 5. K6T — K6 + `spark.network.timeout` 600초 1회 (2026-12-03, `runs/18/K6T-r1/`)
+
+- 방법: K6과 같은 jar + `SPARK_EXTRA="--conf spark.network.timeout=600s" bash fig6a.sh 0`. 끝난 뒤 D+C jar로 복구함
+
+| | G-2 (5회) | K6-r1 | K6T-r1 |
+|---|---|---|---|
+| heartbeat 시간 초과 | 0 | 10 | **0** |
+| KM1 executor 수 | 1 | 5 | **1** |
+| 첫 kill | 239~293초, PR이 C에서 빠질 때 | (heartbeat로 먼저 죽음) | 370초(19%), **PR이 C 첫 번째이고 OCM일 때** (논문 Alg.1 그대로) |
+| KM1 limit @첫 kill | 10.0~10.7GB | 10.5GB | 10.4GB |
+| 첫 kill 뒤 300초 puff KM1 / PR | +4.4~5.7 / +0.9~1.9GB | — | +3.9 / +3.1GB |
+| KM1 최대 크기 | 13.5~14.2GB | 14.1GB(여러 executor 합 아님, 최대값) | **13.9GB (노드 50%)** |
+| 실행 초 PR / KM1 / KM2 | 약 1634 / 665~747 / 약 1490 | 1644 / 1915 / 2234 | 1662 / 816 / 1937 |
+
+- KM1은 suspend 약 3분(11:18~11:21, swap 200→347MB)에도 executor가 살아남음 → K6의 heartbeat 시간 초과는 Spark 120초 제한 때문
+- **정정**: K6에서 KM1이 작았던 건 executor가 죽어서였음. OCM 유지시간을 늘려도 KM1은 여전히 노드 50%까지 큼
+  - 첫 kill 뒤 PR이 먼저 puff를 받지만, Alg.1 backoff(ϕ/Nc)로 KM1도 받음 → KM1 +3.9GB
+- **추측**: KM1 과다의 주된 몫은 (a) 첫 kill 전 초반에 이미 37%까지 큰 것. 이는 우리 PR이 초반에 OCM이 적어 puff를 덜 가져가기 때문 (2·4절)
